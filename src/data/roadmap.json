@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-27T12:33:04Z",
+ "generated": "2026-12-01T21:16:38Z",
  "columns": [
   "In progress",
   "Next",
@@ -9,12 +9,12 @@
   "Done"
  ],
  "counts": {
-  "In progress": 2,
-  "Next": 1,
+  "In progress": 4,
+  "Next": 0,
   "Quick wins": 0,
-  "Backlog": 21,
-  "Later": 3,
-  "Done": 441
+  "Backlog": 27,
+  "Later": 2,
+  "Done": 444
  },
  "items": [
   {
@@ -1205,14 +1205,14 @@
   },
   {
    "title": "Research: every computation that could run on the GPU",
-   "state": "open",
-   "column": "Later",
+   "state": "closed",
+   "column": "Done",
    "labels": [
     "enhancement",
     "area: research",
     "area: performance"
    ],
-   "closed": null
+   "closed": "2026-11-29"
   },
   {
    "title": "Open breadslicer:// links in the running window",
@@ -1226,13 +1226,13 @@
   },
   {
    "title": "Linux/macOS compatibility and cross-platform packaging",
-   "state": "open",
-   "column": "In progress",
+   "state": "closed",
+   "column": "Done",
    "labels": [
     "area: delivery",
     "roadmap"
    ],
-   "closed": null
+   "closed": "2026-11-28"
   },
   {
    "title": "Multiple build plates and a job queue",
@@ -4358,7 +4358,7 @@
   {
    "title": "Moving a support is hard to find: M highlights, dragging removes",
    "state": "open",
-   "column": "Next",
+   "column": "In progress",
    "labels": [
     "bug",
     "area: supports",
@@ -4450,6 +4450,97 @@
    "column": "Done",
    "labels": [],
    "closed": "2026-11-26"
+  },
+  {
+   "title": "Calibrator: separate scale from wall offset with blocks of very different sizes",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: profiles"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Calibrator: no exposure advice when walls and holes disagree",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: profiles"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Calibrator: count a slit open only if it is open end to end",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: profiles"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Calibrator: say nothing needs changing when the numbers are within caliper resolution",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: profiles"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Startup got slow again: viewport pipelines and the profile catalog",
+   "state": "closed",
+   "column": "Done",
+   "labels": [
+    "bug",
+    "area: performance"
+   ],
+   "closed": "2026-11-28"
+  },
+  {
+   "title": "macOS build",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "area: delivery"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Anti-aliased rasterizing walks every pixel of every span",
+   "state": "open",
+   "column": "In progress",
+   "labels": [
+    "enhancement",
+    "area: slicing"
+   ],
+   "closed": null
+  },
+  {
+   "title": "The frame check and the support paint find no tips on real supports",
+   "state": "open",
+   "column": "In progress",
+   "labels": [
+    "bug",
+    "area: analysis",
+    "area: supports"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Keep other programs' data in .bread (bread-format 0.6.0, spec v3)",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: supports",
+    "area: file formats"
+   ],
+   "closed": null
   }
  ]
 }
