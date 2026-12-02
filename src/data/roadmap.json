@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T21:16:38Z",
+ "generated": "2026-12-02T16:53:15Z",
  "columns": [
   "In progress",
   "Next",
@@ -9,12 +9,12 @@
   "Done"
  ],
  "counts": {
-  "In progress": 4,
+  "In progress": 5,
   "Next": 0,
   "Quick wins": 0,
-  "Backlog": 27,
+  "Backlog": 25,
   "Later": 2,
-  "Done": 444
+  "Done": 445
  },
  "items": [
   {
@@ -665,14 +665,14 @@
   },
   {
    "title": "Physics-based member limit and \"Reinforce weak spots\"",
-   "state": "open",
-   "column": "Backlog",
+   "state": "closed",
+   "column": "Done",
    "labels": [
     "enhancement",
     "area: analysis",
     "area: supports"
    ],
-   "closed": null
+   "closed": "2026-12-01"
   },
   {
    "title": "Lifts and wait-before-cure driven by estimated force",
@@ -4534,7 +4534,7 @@
   {
    "title": "Keep other programs' data in .bread (bread-format 0.6.0, spec v3)",
    "state": "open",
-   "column": "Backlog",
+   "column": "In progress",
    "labels": [
     "enhancement",
     "area: supports",
