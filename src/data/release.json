@@ -17,12 +17,12 @@
  "printers": 171,
  "dev": {
   "_note": "Breadslicer Dev, the pre-release channel: its own app beside the release. Update with every dev build the thread announces.",
-  "version": "0.5.0-dev.5",
-  "date": "2026-11-28",
-  "installer": "https://github.com/breadslicer-app/breadslicer/releases/download/v0.5.0-dev.5/Breadslicer-0.5.0-dev.5-windows-x64-setup.exe",
-  "installer_size": "44.8 MB",
-  "installer_sha256": "74806f5b9abed7c87c91b23633c0ea96df2ce2cdb584bdf1e1d7acea79ea37b0",
-  "page": "https://github.com/breadslicer-app/breadslicer/releases/tag/v0.5.0-dev.5",
+  "version": "0.5.0-dev.6",
+  "date": "2026-12-03",
+  "installer": "https://github.com/breadslicer-app/breadslicer/releases/download/v0.5.0-dev.6/Breadslicer-0.5.0-dev.6-windows-x64-setup.exe",
+  "installer_size": "44.9 MB",
+  "installer_sha256": "6a9e7fe44da28bd874338bc441738f65f4661ed140d64ef2996ab23606678a65",
+  "page": "https://github.com/breadslicer-app/breadslicer/releases/tag/v0.5.0-dev.6",
   "linux": {
    "_note": "The Linux builds of Breadslicer Dev: x86_64, glibc 2.35 or newer. There is no regular Linux release yet, and they do not update themselves. Linux builds come with some dev releases only: version is the dev build these files belong to, which can be older than dev.version.",
    "version": "0.5.0-dev.4",
