@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T16:53:15Z",
+ "generated": "2026-12-03T18:52:02Z",
  "columns": [
   "In progress",
   "Next",
@@ -9,12 +9,12 @@
   "Done"
  ],
  "counts": {
-  "In progress": 5,
+  "In progress": 3,
   "Next": 0,
   "Quick wins": 0,
   "Backlog": 25,
   "Later": 2,
-  "Done": 445
+  "Done": 449
  },
  "items": [
   {
@@ -4512,24 +4512,24 @@
   },
   {
    "title": "Anti-aliased rasterizing walks every pixel of every span",
-   "state": "open",
-   "column": "In progress",
+   "state": "closed",
+   "column": "Done",
    "labels": [
     "enhancement",
     "area: slicing"
    ],
-   "closed": null
+   "closed": "2026-12-03"
   },
   {
    "title": "The frame check and the support paint find no tips on real supports",
-   "state": "open",
-   "column": "In progress",
+   "state": "closed",
+   "column": "Done",
    "labels": [
     "bug",
     "area: analysis",
     "area: supports"
    ],
-   "closed": null
+   "closed": "2026-12-03"
   },
   {
    "title": "Keep other programs' data in .bread (bread-format 0.6.0, spec v3)",
@@ -4541,6 +4541,24 @@
     "area: file formats"
    ],
    "closed": null
+  },
+  {
+   "title": "Repair waits behind the support prescan",
+   "state": "closed",
+   "column": "Done",
+   "labels": [
+    "bug"
+   ],
+   "closed": "2026-12-03"
+  },
+  {
+   "title": "Slicing again after an anti-aliasing change says only 'up to date'",
+   "state": "closed",
+   "column": "Done",
+   "labels": [
+    "enhancement"
+   ],
+   "closed": "2026-12-03"
   }
  ]
 }
