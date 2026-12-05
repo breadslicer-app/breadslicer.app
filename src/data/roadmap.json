@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T09:57:03Z",
+ "generated": "2026-12-05T10:49:05Z",
  "columns": [
   "In progress",
   "Next",
@@ -9,12 +9,12 @@
   "Done"
  ],
  "counts": {
-  "In progress": 6,
+  "In progress": 5,
   "Next": 0,
   "Quick wins": 0,
   "Backlog": 25,
   "Later": 2,
-  "Done": 451
+  "Done": 452
  },
  "items": [
   {
@@ -4589,10 +4589,10 @@
   },
   {
    "title": "Split with lines drawn across the plate, seen from above",
-   "state": "open",
-   "column": "In progress",
+   "state": "closed",
+   "column": "Done",
    "labels": [],
-   "closed": null
+   "closed": "2026-12-05"
   },
   {
    "title": "Repair: a check box to remove the sealed cavities",
