@@ -23,7 +23,7 @@ const ogImage = new URL(image ?? "/assets/og-image.png", "https://breadslicer.ap
 const ld = jsonld ? (Array.isArray(jsonld) ? jsonld : [jsonld]) : [];
 // Inside <script>, "</" would end the tag: escape it.
 const ldText = (o: object) => JSON.stringify(o).replace(/</g, "\\u003c");
-const fullTitle = title ? `${title} · Breadslicer` : "Breadslicer — native resin (MSLA) slicer for Windows";
+const fullTitle = title ? `${title} · Breadslicer` : "Breadslicer — free, open-source resin (MSLA) slicer for Windows";
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const here = Astro.url.pathname.replace(/\/?$/, "/");
 const isHome = here === "/";

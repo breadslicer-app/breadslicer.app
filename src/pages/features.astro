@@ -8,7 +8,7 @@ const features = (await getCollection("features")).sort((a, b) => a.data.order -
 const rendered = await Promise.all(features.map(async (f) => ({ f, Content: (await render(f)).Content })));
 ---
 <Base title="Features" description="Every tool in Breadslicer: supports by hand or in one click, exact hollowing, drains, repair, auto-orient, arrange and fill bed, review and Fix all, autosave and the .bread project format.">
-  <PageHead eyebrow="Features" lede="Everything you need between a downloaded model and a print, in five tabs, left to right. The recordings below are the app itself, not mockups.">
+  <PageHead eyebrow="Features" lede="Everything you need between a downloaded model and a print, in four tabs, left to right. The recordings below are the app itself, not mockups.">
     Every tool, <em>up close.</em>
     <nav slot="after" class="feature-index" aria-label="Tools on this page">
       {features.map((f) => <a href={`#${slugify(f.data.kicker.split("·")[0])}`}>{f.data.kicker.split("·")[0].trim()}</a>)}
