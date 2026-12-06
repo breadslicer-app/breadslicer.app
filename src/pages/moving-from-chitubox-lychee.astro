@@ -1,0 +1,93 @@
+---
+// Moving from CHITUBOX or Lychee. Naming them is fine (Damian, 2026-12-06) as long as every claim holds:
+// their prices and editions come from their own pages, checked on CHECKED; Breadslicer's facts come from the
+// published release notes and the site's data. Speed comparisons wait for the public benchmark (issue #891).
+// Nothing from private research on Lychee.
+import Base from "../layouts/Base.astro";
+import PageHead from "../components/PageHead.astro";
+import release from "../data/release.json";
+import printers from "../data/printers.json";
+import { SITE } from "../lib/seo";
+
+const CHECKED = "2026-12-06";
+const CHITUBOX_SRC = "https://www.chitubox.com/en/index";
+const LYCHEE_SRC = "https://lychee.co/pricing-and-subscription";
+
+const inRelease = printers.printers.filter((p) => p.in_release && p.id !== "generic-machine");
+const writes = inRelease.filter((p) => p.exports).length;
+const ctb = inRelease.filter((p) => p.formats.some((f: { label: string; writable: boolean }) => f.writable && f.label.startsWith(".ctb"))).length;
+
+const title = "Moving from CHITUBOX or Lychee to Breadslicer";
+const description = `Breadslicer is a free resin slicer: no subscription, no ads on export, no account. It opens Lychee .lys scenes with their supports and hollows, imports Lychee and Photon Workshop printer settings, and writes CHITUBOX .ctb files for ${ctb} printers.`;
+
+const faq = [
+  { q: "Is Breadslicer a free alternative to CHITUBOX Pro and Lychee Plus?", a: `Breadslicer is free: no subscription, no ads, no account. CHITUBOX Pro costs $15.99 a month or $169 a year, and Lychee Plus €9.99 a month or €99.90 a year, as their own pages listed them on ${CHECKED}.` },
+  { q: "Can Breadslicer open my Lychee scenes?", a: "Yes: Lychee scene files (.lys) open with the models in place, the printer and resin, the supports as editable Breadslicer supports, and the hollows with their drains. Lychee support files (.lyt) do not open yet." },
+  { q: "Can Breadslicer write CHITUBOX .ctb files?", a: `Yes, versions 2 to 5, for the ${ctb} printers that read them. It does not open CHITUBOX project files.` },
+];
+const jsonld = [
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    name: title,
+    description,
+    url: `${SITE}/moving-from-chitubox-lychee/`,
+    dateModified: CHECKED,
+    about: { "@id": `${SITE}/#app` },
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faq.map((x) => ({ "@type": "Question", name: x.q, acceptedAnswer: { "@type": "Answer", text: x.a } })),
+  },
+];
+---
+<Base title={title} description={description} jsonld={jsonld}>
+  <PageHead eyebrow="Switching" lede={`Breadslicer is free: no subscription, no ads on export, no account. Here is what it opens from CHITUBOX and Lychee, what each one costs, and what they charge for that Breadslicer gives you.`}>
+    Moving from CHITUBOX <em>or Lychee.</em>
+  </PageHead>
+
+  <section class="section section-plain" aria-label="Moving from CHITUBOX or Lychee">
+    <div class="wrap prose" style="margin-bottom:clamp(56px,8vw,96px)">
+      <h2>What it costs</h2>
+      <div style="overflow-x:auto">
+        <table class="data-table">
+          <thead><tr><th></th><th>Free edition</th><th>Paid edition</th></tr></thead>
+          <tbody>
+            <tr><th>Breadslicer</th><td>Everything: free and open source (AGPL-3.0), no ads, no account</td><td>None</td></tr>
+            <tr><th>CHITUBOX</th><td>CHITUBOX Basic</td><td>CHITUBOX Pro: $15.99 a month, $169 a year, $299 a year for teams. Needs an Internet connection; one licence on 2 devices.</td></tr>
+            <tr><th>Lychee</th><td>Lychee Lite, with ads on export</td><td>Lychee Plus: €9.99 a month, or €99.90 a year plus local taxes. 3 activations.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="muted small">CHITUBOX and Lychee prices and editions as their own pages listed them on {CHECKED}: <a href={CHITUBOX_SRC} rel="noopener">CHITUBOX</a>, <a href={LYCHEE_SRC} rel="noopener">Lychee</a>.</p>
+
+      <h2>What they charge for, and Breadslicer doesn’t</h2>
+      <p>On Lychee’s page these are in Plus, the paid edition. In Breadslicer {release.version} they come free:</p>
+      <ul>
+        <li><strong>3D hollowing.</strong> Lychee Lite has 2D hollowing; voxel 3D hollowing is Plus. Breadslicer hollows with voxels, with drains where you click.</li>
+        <li><strong>Cutting a model.</strong> Planar cut and the split tool are Plus. Breadslicer cuts along a stroke or a lasso you draw, with pins and magnet holes in the cut.</li>
+        <li><strong>Printing over Wi-Fi.</strong> Plus, for some printers. Breadslicer sends prints to ELEGOO printers over Wi-Fi and shows their cameras.</li>
+        <li><strong>No ads on export.</strong> Lychee Lite shows ads when you export; Breadslicer has none.</li>
+      </ul>
+      <p>CHITUBOX Pro is a subscription that needs an Internet connection. Breadslicer slices on your PC, with no account.</p>
+
+      <h2>What Breadslicer opens from them</h2>
+      <ul>
+        <li><strong>Lychee scenes (.lys)</strong> open with the models in place, the printer and resin, the supports turned into editable Breadslicer supports, and the hollows with their drains and solid zones.</li>
+        <li><strong>Lychee and Photon Workshop printer settings</strong> (.lyp, .pwsp) import into your own library from File › Import printer settings.</li>
+        <li><strong>CHITUBOX files:</strong> Breadslicer writes .ctb, versions 2 to 5, for the {ctb} printers that read it, and the print file for {writes} of its {release.printers} printers.</li>
+        <li><strong>Pre-supported models</strong> are recognised on import: keep their supports, separate them, or replace them with Breadslicer’s.</li>
+      </ul>
+
+      <h2>What it doesn’t do yet</h2>
+      <ul>
+        <li>It runs on Windows; Lychee also runs on macOS and Linux. Breadslicer has an early Linux build in its development channel, and no macOS build.</li>
+        <li>Lychee support files (.lyt) don’t open yet (<a href="https://github.com/breadslicer-app/breadslicer/issues/885" rel="noopener">#885</a>), nor CHITUBOX project files.</li>
+        <li>Speed: a public, reproducible benchmark against the other slicers is on the way (<a href="https://github.com/breadslicer-app/breadslicer/issues/891" rel="noopener">#891</a>). Until it is published, this page makes no speed claims.</li>
+      </ul>
+
+      <p><a class="link" href={release.installer}>Download Breadslicer for {release.platform}</a> · <a class="link" href="/printers/">Is my printer there?</a></p>
+    </div>
+  </section>
+</Base>

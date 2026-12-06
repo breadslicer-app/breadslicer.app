@@ -42,6 +42,7 @@ export const GET: APIRoute = async () => {
     `- [Features](${base}/features/): every tool, with what it does and its shortcuts`,
     `- [Performance](${base}/performance/): measured timings, each with its method, build, date and machine`,
     `- [Printers and formats](${base}/printers/): every printer profile and the print files Breadslicer writes`,
+    `- [Moving from CHITUBOX or Lychee](${base}/moving-from-chitubox-lychee/): what Breadslicer opens from them (Lychee .lys scenes with supports and hollows, Lychee and Photon Workshop printer settings), the .ctb files it writes, and what each one costs`,
     `- [The .bread format](${base}/bread-format/): the open project format, with supports saved as editable data`,
     `- [Roadmap](${base}/roadmap/): the real work board`,
     `- [Changelog](${base}/changelog/)`,
