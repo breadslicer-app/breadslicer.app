@@ -6,8 +6,9 @@ import release from "../data/release.json";
 import { organization, website, software } from "../lib/seo";
 import { formatDate } from "../lib/format";
 import { useTranslations } from "../i18n/ui";
+import { FAQ, faqPage } from "../lib/faq";
 
-const jsonld = [website(), organization(), software(useTranslations("en")("site.description"))];
+const jsonld = [website(), organization(), software(useTranslations("en")("site.description")), faqPage()];
 
 // The roadmap section, straight from the board: what just came out of the oven
 // (the last issues closed) and what is in it (in progress and next, then the
@@ -387,6 +388,20 @@ const open = Object.entries(counts).filter(([c]) => c !== "Done").reduce((s, [, 
     </section>
 
     <!-- ============ DOWNLOAD ============ -->
+    <section class="section faq" id="faq" aria-labelledby="faq-title">
+      <div class="faq-inner">
+        <h2 id="faq-title">Questions people ask</h2>
+        <dl class="faq-list">
+          {FAQ.map((x) => (
+            <div class="faq-item">
+              <dt>{x.q}</dt>
+              <dd>{x.a}</dd>
+            </div>
+          ))}
+        </dl>
+      </div>
+    </section>
+
     <section class="section section-cta" id="download" data-section="download" aria-labelledby="download-title">
       <div class="section-bar">
         <span class="mono">05 / Download</span>
