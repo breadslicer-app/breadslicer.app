@@ -311,7 +311,7 @@ const open = Object.entries(counts).filter(([c]) => c !== "Done").reduce((s, [, 
             <p>On our 8-core, 16-thread test machine, 991 layers are encoded at once and written in 0.12 s. Supports are prepared on the spare cores while you look at the cavity.</p>
           </article>
           <article class="why-stat">
-            <span class="why-num mono">65<small>MB</small></span>
+            <span class="why-num mono">{release.exe_size.split(" ")[0]}<small>{release.exe_size.split(" ")[1]}</small></span>
             <h3>No browser inside.</h3>
             <p>One executable and its printer profiles, talking to the GPU through DirectX 12 or Vulkan, directly.</p>
           </article>
