@@ -1,6 +1,6 @@
 ---
 title: "The review in one sweep: from 58 seconds to 0.65"
-summary: "Breadslicer checks every slice for islands, suction cups and other print failures. On a large hollow model that check took a minute and Fix all took fourteen. How we rebuilt it around one pass over the layers."
+summary: "After slicing, Breadslicer reviews the result for islands, suction cups and other print failures. On a large hollow model that check took a minute and Fix all took fourteen. How we rebuilt it around one pass over the layers."
 slug: review-in-one-sweep
 date: 2026-11-05
 kind: paper
@@ -8,7 +8,7 @@ tags: [review, islands, performance, method]
 draft: false
 ---
 
-Every time Breadslicer slices, it reviews the result before you print: parts that start in mid-air (islands), cavities that will act as suction cups against the film, hollows with no drain, things off the plate. The review is the last line between a sliced file and a failed print, so it has to be right. It also has to be fast, or people stop waiting for it.
+Every time Breadslicer slices, it reviews the result right away: parts that start in mid-air (islands), cavities that will act as suction cups against the film, hollows with no drain, things off the plate. The review is the last line between a sliced file and a failed print, so it has to be right. It also has to be fast, or people stop waiting for it.
 
 In early November it was neither on large models. On a hollow worm sculpture of more than 2,000 layers, the review took **58 seconds** and used **8.9 GiB** of memory. *Fix all* on the same scene took **868 seconds**. And after Fix all, some islands it had just supported were still in the list.
 

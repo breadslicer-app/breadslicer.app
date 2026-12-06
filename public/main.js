@@ -102,15 +102,15 @@
     for (var e = 0; e < 4; e++) {                     // the slab's sides; the top covers the back ones
       var a = pq[e], b = pq[(e + 1) % 4];
       ctx.beginPath(); ctx.moveTo(a[0], a[1]); ctx.lineTo(b[0], b[1]); ctx.lineTo(b[0], b[1] + slab); ctx.lineTo(a[0], a[1] + slab); ctx.closePath();
-      ctx.fillStyle = e % 2 ? "#141617" : "#1d2022"; ctx.fill();
+      ctx.fillStyle = e % 2 ? "#16110d" : "#211a14"; ctx.fill();
     }
     quad(ph, -1);
     var pg = ctx.createLinearGradient(pq[0][0], pq[0][1], pq[2][0], pq[2][1]);
-    pg.addColorStop(0, "#2a2e31"); pg.addColorStop(1, "#1a1d1f");
+    pg.addColorStop(0, "#2f261e"); pg.addColorStop(1, "#1d1712");
     ctx.fillStyle = pg; ctx.fill();
-    ctx.lineWidth = px; ctx.strokeStyle = "rgba(236,238,239,.14)"; ctx.stroke();
+    ctx.lineWidth = px; ctx.strokeStyle = "rgba(245,236,222,.14)"; ctx.stroke();
     ctx.save(); quad(ph, -1); ctx.clip();
-    ctx.strokeStyle = "rgba(236,238,239,.05)";
+    ctx.strokeStyle = "rgba(245,236,222,.05)";
     for (var g = 1; g < 10; g++) {
       var t = -ph + (2 * ph * g) / 10, u1 = pt(t, -ph, -1), u2 = pt(t, ph, -1), v1 = pt(-ph, t, -1), v2 = pt(ph, t, -1);
       ctx.beginPath(); ctx.moveTo(u1[0], u1[1]); ctx.lineTo(u2[0], u2[1]); ctx.moveTo(v1[0], v1[1]); ctx.lineTo(v2[0], v2[1]); ctx.stroke();
@@ -476,7 +476,7 @@
       ctx.clearRect(0, 0, canvas.width, canvas.height);
       ctx.drawImage(off, sx, sy, sw, sh, 0, 0, canvas.width, canvas.height);
       if (z >= 8) {                                        // pixel grid, like the app's crisp view
-        ctx.strokeStyle = "rgba(236,238,239,0.08)"; ctx.lineWidth = 1; ctx.beginPath();
+        ctx.strokeStyle = "rgba(245,236,222,0.08)"; ctx.lineWidth = 1; ctx.beginPath();
         var cell = canvas.width / sw;
         for (var gx = 0; gx <= sw; gx++) { var px = Math.round(gx * cell) + 0.5; ctx.moveTo(px, 0); ctx.lineTo(px, canvas.height); }
         for (var gy = 0; gy <= sh; gy++) { var py = Math.round(gy * cell) + 0.5; ctx.moveTo(0, py); ctx.lineTo(canvas.width, py); }
