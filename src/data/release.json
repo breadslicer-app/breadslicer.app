@@ -1,38 +1,15 @@
 {
- "_note": "The build the site offers. Update it with every release: the version, the installer and the zip on GitHub with their sizes as GitHub lists them in bytes (said in decimal MB, never rounded up) and SHA-256, the size of breadslicer.exe inside the zip, and the release post. `printers` is how many printer profiles that build has (without generic-machine). Then run `npm run data:printers`, which reads the profiles at the tag v<version>.",
- "version": "0.5.0-beta.2",
- "channel": "beta",
- "date": "2026-11-24",
+ "_note": "The build the site offers. Since 2026-12-07 (issue #909) the only published build is Breadslicer Dev: every earlier release and tag was taken down, so there is no stable or beta, no zip and no Linux package. Update this with every build the thread announces: version, date, the installer on GitHub with its size as GitHub lists it in bytes (said in decimal MB, never rounded up) and SHA-256, the release page. `printers` is how many printer profiles that build has (without generic-machine). Then run `node scripts/export-printers.mjs --ref v<version>`, which reads the profiles at that tag.",
+ "version": "0.5.0-dev.7",
+ "channel": "dev",
+ "date": "2026-12-07",
  "platform": "Windows",
- "installer": "https://github.com/breadslicer-app/breadslicer/releases/download/v0.5.0-beta.2/Breadslicer-0.5.0-beta.2-windows-x64-setup.exe",
- "installer_size": "42.5 MB",
- "installer_sha256": "98273f91d457197c4bb018b4efbb2df868af7c87b3ae045a244cd86524957c28",
- "zip": "https://github.com/breadslicer-app/breadslicer/releases/download/v0.5.0-beta.2/Breadslicer-0.5.0-beta.2-windows-x64.zip",
- "zip_size": "57.1 MB",
- "zip_sha256": "58b17539fb86f3d4a614cf356b604062e9fd24bcdf3e91c1403b2fc7e8e9f7f7",
+ "installer": "https://github.com/breadslicer-app/breadslicer/releases/download/v0.5.0-dev.7/Breadslicer-0.5.0-dev.7-windows-x64-setup.exe",
+ "installer_size": "44.9 MB",
+ "installer_sha256": "569ba433a674b391de9f4d07c2512b9db3af68baf5eae4c016a98cff5d8eac06",
  "exe_size": "95 MB",
- "page": "https://github.com/breadslicer-app/breadslicer/releases/tag/v0.5.0-beta.2",
+ "page": "https://github.com/breadslicer-app/breadslicer/releases/tag/v0.5.0-dev.7",
  "all": "https://github.com/breadslicer-app/breadslicer/releases",
- "post": "/blog/v0.5.0-beta.2-release/",
- "printers": 171,
- "dev": {
-  "_note": "Breadslicer Dev, the pre-release channel: its own app beside the release. Update with every dev build the thread announces.",
-  "version": "0.5.0-dev.6",
-  "date": "2026-12-03",
-  "installer": "https://github.com/breadslicer-app/breadslicer/releases/download/v0.5.0-dev.6/Breadslicer-0.5.0-dev.6-windows-x64-setup.exe",
-  "installer_size": "44.9 MB",
-  "installer_sha256": "6a9e7fe44da28bd874338bc441738f65f4661ed140d64ef2996ab23606678a65",
-  "page": "https://github.com/breadslicer-app/breadslicer/releases/tag/v0.5.0-dev.6",
-  "linux": {
-   "_note": "The Linux builds of Breadslicer Dev: x86_64, glibc 2.35 or newer. There is no regular Linux release yet, and they do not update themselves. Linux builds come with some dev releases only: version is the dev build these files belong to, which can be older than dev.version.",
-   "version": "0.5.0-dev.4",
-   "appimage": "https://github.com/breadslicer-app/breadslicer/releases/download/v0.5.0-dev.4/Breadslicer-0.5.0-dev.4-x86_64.AppImage",
-   "appimage_size": "53.5 MB",
-   "appimage_sha256": "a19ead6768e8c2c8c86c45b4d9927895a6e06a8c6b7900c7aa58ff0f2844b252",
-   "tar": "https://github.com/breadslicer-app/breadslicer/releases/download/v0.5.0-dev.4/Breadslicer-0.5.0-dev.4-linux-x86_64.tar.gz",
-   "tar_size": "59.0 MB",
-   "tar_sha256": "abfca8b3ec95ec642df96aa3328168d00acee370ce7c18a3f7d4531d9d596992",
-   "pkgbuild": "https://github.com/breadslicer-app/breadslicer/releases/download/v0.5.0-dev.4/PKGBUILD"
-  }
- }
+ "post": "https://github.com/breadslicer-app/breadslicer/releases/tag/v0.5.0-dev.7",
+ "printers": 170
 }

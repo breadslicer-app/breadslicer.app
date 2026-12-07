@@ -6,7 +6,7 @@ const inRelease = printers.printers.filter((p) => p.in_release && p.id !== "gene
 const brands = new Set(inRelease.map((p) => p.brand)).size;
 const writes = inRelease.filter((p) => p.exports).length;
 const ctb = inRelease.filter((p) => p.formats.some((f: { label: string; writable: boolean }) => f.writable && f.label.startsWith(".ctb"))).length;
-const linux = (release as { dev?: { linux?: { version?: string } } }).dev?.linux?.version;
+const linux = (release as { dev?: { linux?: { version?: string } } }).dev?.linux?.version; // none published since 2026-12-07
 
 export type QA = { q: string; a: string };
 
@@ -31,7 +31,7 @@ export const FAQ: QA[] = [
   },
   {
     q: "Is it finished?",
-    a: `It is an open beta: ${release.version}. It prints, and the team prints with it; check the first print on a printer that has not been tested on real prints yet.`,
+    a: `Not yet. The build you can download is Breadslicer Dev ${release.version}, the work in progress. It prints, and the team prints with it; check the first print on a printer that has not been tested on real prints yet.`,
   },
 ];
 

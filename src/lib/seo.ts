@@ -51,7 +51,7 @@ export function software(description: string) {
     downloadUrl: release.installer,
     installUrl: release.installer,
     fileSize: release.installer_size,
-    releaseNotes: abs(release.post),
+    releaseNotes: release.page,
     license: "https://www.gnu.org/licenses/agpl-3.0.html",
     isAccessibleForFree: true,
     offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },

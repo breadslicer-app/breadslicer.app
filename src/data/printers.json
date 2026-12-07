@@ -1,7 +1,7 @@
 {
- "generated": "2026-11-24",
- "release": "0.5.0-beta.2",
- "count": 171,
+ "generated": "2026-12-07",
+ "release": "0.5.0-dev.7",
+ "count": 170,
  "exporting": 105,
  "printers": [
   {
@@ -41,7 +41,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 8,
+     "bottom_s": 30,
+     "bottom_layers": 3,
+     "lift_mm": 5,
+     "lift_mm_min": 65
+    }
+   ]
   },
   {
    "id": "anet-n7",
@@ -80,7 +92,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 4,
+     "bottom_s": 40,
+     "bottom_layers": 6,
+     "lift_mm": 8,
+     "lift_mm_min": 240
+    }
+   ]
   },
   {
    "id": "anycubic-photon",
@@ -119,7 +143,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 8,
+     "bottom_s": 30,
+     "bottom_layers": 3,
+     "lift_mm": 5,
+     "lift_mm_min": 65
+    }
+   ]
   },
   {
    "id": "anycubic-photon-d2",
@@ -9529,7 +9565,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 4,
+     "bottom_s": 40,
+     "bottom_layers": 6,
+     "lift_mm": 8,
+     "lift_mm_min": 240
+    }
+   ]
   },
   {
    "id": "anycubic-photon-zero",
@@ -9619,7 +9667,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 2,
+     "bottom_s": 30,
+     "bottom_layers": 5,
+     "lift_mm": 9,
+     "lift_mm_min": 60
+    }
+   ]
   },
   {
    "id": "concepts3d-athena-12k",
@@ -9658,7 +9718,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 2,
+     "bottom_s": 30,
+     "bottom_layers": 5,
+     "lift_mm": 9,
+     "lift_mm_min": 60
+    }
+   ]
   },
   {
    "id": "creality-ct-133-pro",
@@ -9697,7 +9769,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 3,
+     "bottom_s": 30,
+     "bottom_layers": 6,
+     "lift_mm": 7,
+     "lift_mm_min": 70
+    }
+   ]
   },
   {
    "id": "creality-halot-lite",
@@ -9736,7 +9820,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 3.5,
+     "bottom_s": 15,
+     "bottom_layers": 5,
+     "lift_mm": 7,
+     "lift_mm_min": 70
+    }
+   ]
   },
   {
    "id": "creality-halot-mage",
@@ -9775,7 +9871,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 2.5,
+     "bottom_s": 30,
+     "bottom_layers": 6,
+     "lift_mm": 8,
+     "lift_mm_min": 60
+    }
+   ]
   },
   {
    "id": "creality-halot-mage-pro",
@@ -9814,7 +9922,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 2.5,
+     "bottom_s": 30,
+     "bottom_layers": 6,
+     "lift_mm": 8,
+     "lift_mm_min": 60
+    }
+   ]
   },
   {
    "id": "creality-halot-mage-s",
@@ -9853,7 +9973,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 2.8,
+     "bottom_s": 30,
+     "bottom_layers": 4,
+     "lift_mm": 8,
+     "lift_mm_min": 300
+    }
+   ]
   },
   {
    "id": "creality-halot-max",
@@ -9892,7 +10024,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 3,
+     "bottom_s": 30,
+     "bottom_layers": 6,
+     "lift_mm": 7,
+     "lift_mm_min": 70
+    }
+   ]
   },
   {
    "id": "creality-halot-one",
@@ -10470,7 +10614,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 2.5,
+     "bottom_s": 30,
+     "bottom_layers": 6,
+     "lift_mm": 6,
+     "lift_mm_min": 60
+    }
+   ]
   },
   {
    "id": "creality-halot-r6",
@@ -10509,7 +10665,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 3,
+     "bottom_s": 40,
+     "bottom_layers": 2,
+     "lift_mm": 5,
+     "lift_mm_min": 120
+    }
+   ]
   },
   {
    "id": "creality-halot-ray",
@@ -10548,7 +10716,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 3,
+     "bottom_s": 30,
+     "bottom_layers": 6,
+     "lift_mm": 8,
+     "lift_mm_min": 65
+    }
+   ]
   },
   {
    "id": "creality-halot-sky",
@@ -10587,7 +10767,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 3,
+     "bottom_s": 30,
+     "bottom_layers": 6,
+     "lift_mm": 7,
+     "lift_mm_min": 70
+    }
+   ]
   },
   {
    "id": "creality-halot-sky-plus",
@@ -10626,7 +10818,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 3,
+     "bottom_s": 30,
+     "bottom_layers": 6,
+     "lift_mm": 8,
+     "lift_mm_min": 65
+    }
+   ]
   },
   {
    "id": "creality-halot-x1",
@@ -11038,7 +11242,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 3.5,
+     "bottom_s": 20,
+     "bottom_layers": 8,
+     "lift_mm": 7,
+     "lift_mm_min": 70
+    }
+   ]
   },
   {
    "id": "creality-ld-002r",
@@ -11077,7 +11293,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 9,
+     "bottom_s": 50,
+     "bottom_layers": 10,
+     "lift_mm": 5,
+     "lift_mm_min": 65
+    }
+   ]
   },
   {
    "id": "creality-ld-006",
@@ -11116,7 +11344,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 3.5,
+     "bottom_s": 15,
+     "bottom_layers": 5,
+     "lift_mm": 7,
+     "lift_mm_min": 70
+    }
+   ]
   },
   {
    "id": "elegoo-jupiter",
@@ -42572,7 +42812,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 8,
+     "bottom_s": 60,
+     "bottom_layers": 5,
+     "lift_mm": 5,
+     "lift_mm_min": 100
+    }
+   ]
   },
   {
    "id": "elegoo-mars-pro",
@@ -48154,7 +48406,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 2.5,
+     "bottom_s": 25,
+     "bottom_layers": 4,
+     "lift_mm": 7,
+     "lift_mm_min": 65
+    }
+   ]
   },
   {
    "id": "elegoo-saturn-3",
@@ -64131,7 +64395,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 7,
+     "bottom_s": 50,
+     "bottom_layers": 6,
+     "lift_mm": 9,
+     "lift_mm_min": 45
+    }
+   ]
   },
   {
    "id": "epax-dx1-pro",
@@ -64170,7 +64446,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 2,
+     "bottom_s": 25,
+     "bottom_layers": 6,
+     "lift_mm": 7,
+     "lift_mm_min": 65
+    }
+   ]
   },
   {
    "id": "epax-dx10-pro-5k",
@@ -64209,7 +64497,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 2.5,
+     "bottom_s": 30,
+     "bottom_layers": 6,
+     "lift_mm": 7,
+     "lift_mm_min": 60
+    }
+   ]
   },
   {
    "id": "epax-dx10-pro-8k",
@@ -64248,7 +64548,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 3,
+     "bottom_s": 25,
+     "bottom_layers": 4,
+     "lift_mm": 7,
+     "lift_mm_min": 40
+    }
+   ]
   },
   {
    "id": "epax-e6-mono",
@@ -64287,7 +64599,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 2,
+     "bottom_s": 20,
+     "bottom_layers": 6,
+     "lift_mm": 6,
+     "lift_mm_min": 60
+    }
+   ]
   },
   {
    "id": "epax-e10-5k",
@@ -64326,7 +64650,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 2.5,
+     "bottom_s": 30,
+     "bottom_layers": 6,
+     "lift_mm": 7,
+     "lift_mm_min": 60
+    }
+   ]
   },
   {
    "id": "epax-e10-8k",
@@ -64365,7 +64701,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 3,
+     "bottom_s": 25,
+     "bottom_layers": 4,
+     "lift_mm": 7,
+     "lift_mm_min": 40
+    }
+   ]
   },
   {
    "id": "epax-e10-mono",
@@ -64404,7 +64752,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 2,
+     "bottom_s": 25,
+     "bottom_layers": 6,
+     "lift_mm": 7,
+     "lift_mm_min": 60
+    }
+   ]
   },
   {
    "id": "epax-x1",
@@ -64443,7 +64803,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 8,
+     "bottom_s": 30,
+     "bottom_layers": 3,
+     "lift_mm": 5,
+     "lift_mm_min": 65
+    }
+   ]
   },
   {
    "id": "epax-x1-4ks",
@@ -64482,7 +64854,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 2,
+     "bottom_s": 25,
+     "bottom_layers": 6,
+     "lift_mm": 7,
+     "lift_mm_min": 65
+    }
+   ]
   },
   {
    "id": "epax-x1k-2k-mono",
@@ -64521,7 +64905,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 2,
+     "bottom_s": 20,
+     "bottom_layers": 6,
+     "lift_mm": 6,
+     "lift_mm_min": 60
+    }
+   ]
   },
   {
    "id": "epax-x10",
@@ -64560,7 +64956,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 8,
+     "bottom_s": 30,
+     "bottom_layers": 3,
+     "lift_mm": 5,
+     "lift_mm_min": 65
+    }
+   ]
   },
   {
    "id": "epax-x10-4k-mono",
@@ -64599,7 +65007,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 2,
+     "bottom_s": 25,
+     "bottom_layers": 6,
+     "lift_mm": 7,
+     "lift_mm_min": 60
+    }
+   ]
   },
   {
    "id": "epax-x10-5k",
@@ -64638,7 +65058,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 2,
+     "bottom_s": 25,
+     "bottom_layers": 5,
+     "lift_mm": 7,
+     "lift_mm_min": 65
+    }
+   ]
   },
   {
    "id": "epax-x133-4k-mono",
@@ -64677,7 +65109,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 8,
+     "bottom_s": 30,
+     "bottom_layers": 3,
+     "lift_mm": 5,
+     "lift_mm_min": 65
+    }
+   ]
   },
   {
    "id": "epax-x133-6k",
@@ -64716,7 +65160,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 2.5,
+     "bottom_s": 25,
+     "bottom_layers": 4,
+     "lift_mm": 7,
+     "lift_mm_min": 65
+    }
+   ]
   },
   {
    "id": "epax-x156-4k-color",
@@ -64755,7 +65211,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 8,
+     "bottom_s": 50,
+     "bottom_layers": 6,
+     "lift_mm": 12,
+     "lift_mm_min": 40
+    }
+   ]
   },
   {
    "id": "flashforge-explorer-max",
@@ -64794,7 +65262,19 @@
      true
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 8,
+     "bottom_s": 30,
+     "bottom_layers": 3,
+     "lift_mm": 5,
+     "lift_mm_min": 65
+    }
+   ]
   },
   {
    "id": "flashforge-focus-8-9",
@@ -64833,7 +65313,19 @@
      true
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 2.5,
+     "bottom_s": 30,
+     "bottom_layers": 3,
+     "lift_mm": 5,
+     "lift_mm_min": 65
+    }
+   ]
   },
   {
    "id": "flashforge-focus-13-3",
@@ -64872,7 +65364,19 @@
      true
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 8,
+     "bottom_s": 30,
+     "bottom_layers": 3,
+     "lift_mm": 5,
+     "lift_mm_min": 65
+    }
+   ]
   },
   {
    "id": "flashforge-foto-6-0",
@@ -64962,7 +65466,19 @@
      true
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 2.5,
+     "bottom_s": 30,
+     "bottom_layers": 3,
+     "lift_mm": 5,
+     "lift_mm_min": 65
+    }
+   ]
   },
   {
    "id": "flashforge-foto-8-9s",
@@ -65001,7 +65517,19 @@
      true
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 2.5,
+     "bottom_s": 30,
+     "bottom_layers": 3,
+     "lift_mm": 5,
+     "lift_mm_min": 65
+    }
+   ]
   },
   {
    "id": "flashforge-foto-13-3",
@@ -65091,46 +65619,19 @@
      true
     ]
    },
-   "resins": []
-  },
-  {
-   "id": "generic-machine",
-   "in_release": true,
-   "brand": "Generic",
-   "name": "Generic Machine",
-   "family": "Generic Machine",
-   "resolution": [
-    2560,
-    1620
-   ],
-   "pixel_um": [
-    55.9,
-    54.9
-   ],
-   "volume_mm": [
-    143,
-    89,
-    175
-   ],
-   "formats": [
+   "resins": [
     {
-     "label": "lumen v1",
-     "writable": false
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 3,
+     "bottom_s": 30,
+     "bottom_layers": 5,
+     "lift_mm": 5,
+     "lift_mm_min": 100
     }
-   ],
-   "exports": false,
-   "features": {
-    "grayscale": false,
-    "two_stage": false,
-    "camera": false,
-    "tilting_vat": false,
-    "network": null,
-    "mirror": [
-     false,
-     false
-    ]
-   },
-   "resins": []
+   ]
   },
   {
    "id": "kelant-s400",
@@ -65169,7 +65670,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 13,
+     "bottom_s": 90,
+     "bottom_layers": 8,
+     "lift_mm": 5,
+     "lift_mm_min": 100
+    }
+   ]
   },
   {
    "id": "longer-orange-4k",
@@ -65303,7 +65816,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 6,
+     "bottom_s": 80,
+     "bottom_layers": 6,
+     "lift_mm": 2,
+     "lift_mm_min": 300
+    }
+   ]
   },
   {
    "id": "longer-orange-30",
@@ -65342,7 +65867,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 6,
+     "bottom_s": 80,
+     "bottom_layers": 6,
+     "lift_mm": 2,
+     "lift_mm_min": 300
+    }
+   ]
   },
   {
    "id": "longer-orange-120",
@@ -65381,7 +65918,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 6,
+     "bottom_s": 80,
+     "bottom_layers": 6,
+     "lift_mm": 2,
+     "lift_mm_min": 300
+    }
+   ]
   },
   {
    "id": "nova3d-bene4",
@@ -65420,7 +65969,19 @@
      true
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 7,
+     "bottom_s": 45,
+     "bottom_layers": 3,
+     "lift_mm": 6,
+     "lift_mm_min": 120
+    }
+   ]
   },
   {
    "id": "nova3d-bene4-mono",
@@ -65459,7 +66020,19 @@
      true
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 1.5,
+     "bottom_s": 20,
+     "bottom_layers": 5,
+     "lift_mm": 6,
+     "lift_mm_min": 120
+    }
+   ]
   },
   {
    "id": "nova3d-bene5",
@@ -65498,7 +66071,19 @@
      true
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 1.5,
+     "bottom_s": 20,
+     "bottom_layers": 5,
+     "lift_mm": 6,
+     "lift_mm_min": 120
+    }
+   ]
   },
   {
    "id": "nova3d-bene6",
@@ -65588,7 +66173,19 @@
      true
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 8,
+     "bottom_s": 30,
+     "bottom_layers": 3,
+     "lift_mm": 5,
+     "lift_mm_min": 65
+    }
+   ]
   },
   {
    "id": "nova3d-elfin2",
@@ -65627,7 +66224,19 @@
      true
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 7,
+     "bottom_s": 45,
+     "bottom_layers": 3,
+     "lift_mm": 6,
+     "lift_mm_min": 120
+    }
+   ]
   },
   {
    "id": "nova3d-elfin2-mono-se",
@@ -65666,7 +66275,19 @@
      true
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 1.5,
+     "bottom_s": 20,
+     "bottom_layers": 5,
+     "lift_mm": 6,
+     "lift_mm_min": 120
+    }
+   ]
   },
   {
    "id": "nova3d-elfin3-mini",
@@ -65705,7 +66326,19 @@
      true
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 7,
+     "bottom_s": 45,
+     "bottom_layers": 3,
+     "lift_mm": 6,
+     "lift_mm_min": 120
+    }
+   ]
   },
   {
    "id": "nova3d-whale",
@@ -65744,7 +66377,19 @@
      true
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 1.5,
+     "bottom_s": 20,
+     "bottom_layers": 5,
+     "lift_mm": 6,
+     "lift_mm_min": 120
+    }
+   ]
   },
   {
    "id": "nova3d-whale2",
@@ -65783,7 +66428,19 @@
      true
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 1.5,
+     "bottom_s": 20,
+     "bottom_layers": 5,
+     "lift_mm": 6,
+     "lift_mm_min": 120
+    }
+   ]
   },
   {
    "id": "nova3d-whale3-pro",
@@ -65822,7 +66479,19 @@
      true
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 2,
+     "bottom_s": 25,
+     "bottom_layers": 4,
+     "lift_mm": 5,
+     "lift_mm_min": 300
+    }
+   ]
   },
   {
    "id": "peopoly-phenom",
@@ -65861,7 +66530,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 8,
+     "bottom_s": 30,
+     "bottom_layers": 3,
+     "lift_mm": 5,
+     "lift_mm_min": 65
+    }
+   ]
   },
   {
    "id": "peopoly-phenom-forge",
@@ -65900,7 +66581,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 2.5,
+     "bottom_s": 25,
+     "bottom_layers": 6,
+     "lift_mm": 3,
+     "lift_mm_min": 60
+    }
+   ]
   },
   {
    "id": "peopoly-phenom-l",
@@ -65939,7 +66632,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 7,
+     "bottom_s": 50,
+     "bottom_layers": 6,
+     "lift_mm": 9,
+     "lift_mm_min": 45
+    }
+   ]
   },
   {
    "id": "peopoly-phenom-noir",
@@ -66029,7 +66734,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 8,
+     "bottom_s": 30,
+     "bottom_layers": 3,
+     "lift_mm": 5,
+     "lift_mm_min": 65
+    }
+   ]
   },
   {
    "id": "peopoly-phenom-xxl-v2",
@@ -66068,7 +66785,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 2,
+     "bottom_s": 30,
+     "bottom_layers": 4,
+     "lift_mm": 1,
+     "lift_mm_min": 60
+    }
+   ]
   },
   {
    "id": "phrozen-shuffle",
@@ -66605,7 +67334,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 8,
+     "bottom_s": 30,
+     "bottom_layers": 3,
+     "lift_mm": 5,
+     "lift_mm_min": 65
+    }
+   ]
   },
   {
    "id": "phrozen-shuffle-lite",
@@ -67391,7 +68132,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 8,
+     "bottom_s": 30,
+     "bottom_layers": 3,
+     "lift_mm": 5,
+     "lift_mm_min": 65
+    }
+   ]
   },
   {
    "id": "phrozen-sonic-4k",
@@ -67430,7 +68183,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 1.8,
+     "bottom_s": 25,
+     "bottom_layers": 6,
+     "lift_mm": 5,
+     "lift_mm_min": 100
+    }
+   ]
   },
   {
    "id": "phrozen-sonic-mega-8k",
@@ -74697,7 +75462,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 2,
+     "bottom_s": 30,
+     "bottom_layers": 6,
+     "lift_mm": 6,
+     "lift_mm_min": 60
+    }
+   ]
   },
   {
    "id": "phrozen-sonic-mini",
@@ -74736,7 +75513,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 1.8,
+     "bottom_s": 25,
+     "bottom_layers": 6,
+     "lift_mm": 5,
+     "lift_mm_min": 100
+    }
+   ]
   },
   {
    "id": "phrozen-sonic-mini-4k",
@@ -83448,7 +84237,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 3,
+     "bottom_s": 25,
+     "bottom_layers": 6,
+     "lift_mm": 7,
+     "lift_mm_min": 100
+    }
+   ]
   },
   {
    "id": "qidi-s-box",
@@ -83487,7 +84288,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 9,
+     "bottom_s": 60,
+     "bottom_layers": 5,
+     "lift_mm": 7,
+     "lift_mm_min": 65
+    }
+   ]
   },
   {
    "id": "qidi-shadow5-5",
@@ -83526,7 +84339,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 8,
+     "bottom_s": 60,
+     "bottom_layers": 5,
+     "lift_mm": 5,
+     "lift_mm_min": 100
+    }
+   ]
   },
   {
    "id": "qidi-shadow6-0-pro",
@@ -83565,7 +84390,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 6,
+     "bottom_s": 45,
+     "bottom_layers": 5,
+     "lift_mm": 5,
+     "lift_mm_min": 65
+    }
+   ]
   },
   {
    "id": "uniformation-gk3",
@@ -83604,7 +84441,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 2.5,
+     "bottom_s": 25,
+     "bottom_layers": 6,
+     "lift_mm": 6,
+     "lift_mm_min": 60
+    }
+   ]
   },
   {
    "id": "uniformation-gk3-pro",
@@ -83745,7 +84594,19 @@
      true
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 2.5,
+     "bottom_s": 30,
+     "bottom_layers": 6,
+     "lift_mm": 7,
+     "lift_mm_min": 60
+    }
+   ]
   },
   {
    "id": "uniformation-gktwo",
@@ -84363,46 +85224,19 @@
      false
     ]
    },
-   "resins": []
-  },
-  {
-   "id": "uniz-ibee",
-   "in_release": true,
-   "brand": "Uniz",
-   "name": "IBEE",
-   "family": "IBEE",
-   "resolution": [
-    3840,
-    2400
-   ],
-   "pixel_um": [
-    50,
-    50
-   ],
-   "volume_mm": [
-    192,
-    120,
-    220
-   ],
-   "formats": [
+   "resins": [
     {
-     "label": "zcode",
-     "writable": false
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 2,
+     "bottom_s": 30,
+     "bottom_layers": 6,
+     "lift_mm": 6,
+     "lift_mm_min": 60
     }
-   ],
-   "exports": false,
-   "features": {
-    "grayscale": true,
-    "two_stage": false,
-    "camera": false,
-    "tilting_vat": false,
-    "network": null,
-    "mirror": [
-     false,
-     true
-    ]
-   },
-   "resins": []
+   ]
   },
   {
    "id": "uniz-ibee-klipper",
@@ -84441,7 +85275,19 @@
      true
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 2.8,
+     "bottom_s": 10,
+     "bottom_layers": 3,
+     "lift_mm": 7,
+     "lift_mm_min": 80
+    }
+   ]
   },
   {
    "id": "voxelab-ceres-8-9",
@@ -84531,7 +85377,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 11,
+     "bottom_s": 35,
+     "bottom_layers": 5,
+     "lift_mm": 5,
+     "lift_mm_min": 60
+    }
+   ]
   },
   {
    "id": "voxelab-proxima-6",
@@ -84570,7 +85428,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 2,
+     "bottom_s": 35,
+     "bottom_layers": 5,
+     "lift_mm": 5,
+     "lift_mm_min": 100
+    }
+   ]
   },
   {
    "id": "voxelab-proxima-6-svgx",
@@ -84609,7 +85479,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 2,
+     "bottom_s": 35,
+     "bottom_layers": 5,
+     "lift_mm": 5,
+     "lift_mm_min": 100
+    }
+   ]
   },
   {
    "id": "wanhao-cgr-mini-mono",
@@ -84648,7 +85530,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 2,
+     "bottom_s": 20,
+     "bottom_layers": 6,
+     "lift_mm": 6,
+     "lift_mm_min": 60
+    }
+   ]
   },
   {
    "id": "wanhao-cgr-mono",
@@ -84687,7 +85581,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 2,
+     "bottom_s": 20,
+     "bottom_layers": 6,
+     "lift_mm": 6,
+     "lift_mm_min": 60
+    }
+   ]
   },
   {
    "id": "wanhao-d7",
@@ -84726,7 +85632,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 8,
+     "bottom_s": 30,
+     "bottom_layers": 3,
+     "lift_mm": 5,
+     "lift_mm_min": 65
+    }
+   ]
   },
   {
    "id": "wanhao-d8",
@@ -84765,7 +85683,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 4,
+     "bottom_s": 40,
+     "bottom_layers": 6,
+     "lift_mm": 8,
+     "lift_mm_min": 240
+    }
+   ]
   },
   {
    "id": "zortrax-inkspire",
@@ -84804,7 +85734,19 @@
      false
     ]
    },
-   "resins": []
+   "resins": [
+    {
+     "in_release": true,
+     "brand": "Generic",
+     "name": "Default (50 um)",
+     "layer_um": 50,
+     "normal_s": 9,
+     "bottom_s": 80,
+     "bottom_layers": 4,
+     "lift_mm": 5,
+     "lift_mm_min": 100
+    }
+   ]
   }
  ]
 }
