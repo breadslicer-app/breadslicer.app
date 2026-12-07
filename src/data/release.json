@@ -7,7 +7,7 @@
  "installer": "https://github.com/breadslicer-app/breadslicer/releases/download/v0.5.0-dev.7/Breadslicer-0.5.0-dev.7-windows-x64-setup.exe",
  "installer_size": "44.9 MB",
  "installer_sha256": "569ba433a674b391de9f4d07c2512b9db3af68baf5eae4c016a98cff5d8eac06",
- "exe_size": "95 MB",
+ "exe_size": "104 MB",
  "page": "https://github.com/breadslicer-app/breadslicer/releases/tag/v0.5.0-dev.7",
  "all": "https://github.com/breadslicer-app/breadslicer/releases",
  "post": "https://github.com/breadslicer-app/breadslicer/releases/tag/v0.5.0-dev.7",
