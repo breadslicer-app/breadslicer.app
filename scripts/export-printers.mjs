@@ -53,7 +53,14 @@ const ANYCUBIC_BINARY = [
   "pm4n", "pwms", "pwma", "pmsq", "pm3", "pm3m", "pm3r", "pm5", "pm5s", "m5sp",
 ];
 
+// Every format a bundled profile names can be written: the slicer's test every_bundled_printer_exports
+// (apps/slicer-cli/tests/bundled_profiles.rs) fails otherwise, since #778 (in 0.5.0-beta.3). describe() only
+// gives each format its label.
 function describe(format, version) {
+  return { ...formatLabel(format, version), writable: true };
+}
+
+function formatLabel(format, version) {
   const v = (version ?? "").toLowerCase();
   switch (format) {
     case "ctb":

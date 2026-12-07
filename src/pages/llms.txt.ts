@@ -28,7 +28,7 @@ export const GET: APIRoute = async () => {
     `- Release notes: ${release.page}`,
     `- Development build: Breadslicer Dev ${release.dev.version}, ${release.dev.installer} (${release.dev.installer_size} installer; it installs beside Breadslicer)`,
     `- Source code: https://github.com/breadslicer-app/breadslicer`,
-    `- Printers: ${release.printers} printer profiles in ${release.version}, from ${brands.length} brands (${brands.join(", ")}). Breadslicer writes the print file for ${writes} of them (.ctb, .goo, .cxdlp, Prusa .sl1 and .sl1s, and Anycubic ZIP and binary files such as .pwmx and .pm7); the others can be prepared and sliced. Each printer has a page with its panel and its print file, and ${withResins} of them list the resin settings their makers publish (exposure, bottom layers, lift): ${base}/printers/`,
+    `- Printers: ${release.printers} printer profiles in ${release.version}, from ${brands.length} brands (${brands.join(", ")}). Breadslicer writes the print file for ${writes === inRelease.length ? "every one of them" : `${writes} of them`} (.ctb, .goo, .cxdlp, .cws, Prusa .sl1 and .sl1s, Anycubic ZIP and binary files such as .pwmx and .pm7, and others)${writes === inRelease.length ? "" : "; the others can be prepared and sliced"}. Each printer has a page with its panel and its print file, and ${withResins} of them list the resin settings their makers publish (exposure, bottom layers, lift): ${base}/printers/`,
     "- Price: free. Community and support on Discord: " + `${base}/community/`,
     "",
     "## What it does",

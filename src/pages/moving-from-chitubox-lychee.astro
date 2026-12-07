@@ -76,7 +76,7 @@ const jsonld = [
       <ul>
         <li><strong>Lychee scenes (.lys)</strong> open with the models in place, the printer and resin, the supports turned into editable Breadslicer supports, and the hollows with their drains and solid zones.</li>
         <li><strong>Lychee and Photon Workshop printer settings</strong> (.lyp, .pwsp) import into your own library from File › Import printer settings.</li>
-        <li><strong>CHITUBOX files:</strong> Breadslicer writes .ctb, versions 2 to 5, for the {ctb} printers that read it, and the print file for {writes} of its {release.printers} printers.</li>
+        <li><strong>CHITUBOX files:</strong> Breadslicer writes .ctb, versions 2 to 5, for the {ctb} printers that read it, and the print file for {writes === inRelease.length ? `every one of its ${release.printers} printers` : `${writes} of its ${release.printers} printers`}.</li>
         <li><strong>Pre-supported models</strong> are recognised on import: keep their supports, separate them, or replace them with Breadslicer’s.</li>
       </ul>
 

@@ -65,7 +65,7 @@ export function software(description: string) {
       "Mesh repair",
       "Auto-orient, arrange and fill bed",
       "Print-file review with Fix all",
-      `${release.printers} resin printer profiles; writes the print file for ${writable} of them`,
+      `${release.printers} resin printer profiles; writes the print file for ${writable === release.printers ? "every one" : `${writable}`} of them`,
       "The .bread project format",
     ],
   };

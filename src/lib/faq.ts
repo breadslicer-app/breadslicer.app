@@ -17,7 +17,7 @@ export const FAQ: QA[] = [
   },
   {
     q: "Which resin printers does it support?",
-    a: `${release.printers} printer profiles from ${brands} brands. For ${writes} of them it writes the print file the printer reads (.ctb, .goo, .cxdlp, Prusa .sl1 and .sl1s, and Anycubic files such as .pwmx and .pm7); every printer has its own page under Printers.`,
+    a: `${release.printers} printer profiles from ${brands} brands. For ${writes === inRelease.length ? "every one of them" : `${writes} of them`} it writes the print file the printer reads (.ctb, .goo, .cxdlp, .cws, Prusa .sl1 and .sl1s, and Anycubic files such as .pwmx and .pm7, among others); every printer has its own page under Printers.`,
   },
   {
     q: "Can it write Chitubox .ctb files?",

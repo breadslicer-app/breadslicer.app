@@ -9,7 +9,7 @@ const rows = data.printers.filter((p) => p.id !== "generic-machine");
 const brands = new Set(rows.map((p) => p.brand));
 ---
 <Base title="Supported printers and formats" description="Every resin printer profile in Breadslicer, its panel, and the print files Breadslicer writes for it.">
-  <PageHead eyebrow="Printers and formats" lede={`${data.count} printer profiles from ${brands.size} brands. Breadslicer writes the print file for ${data.exporting} of them; the others can be prepared and sliced, but their print file is not written yet.`}>
+  <PageHead eyebrow="Printers and formats" lede={`${data.count} printer profiles from ${brands.size} brands. ${data.exporting === data.count ? "Breadslicer writes the print file for every one of them." : `Breadslicer writes the print file for ${data.exporting} of them; the others can be prepared and sliced, but their print file is not written yet.`}`}>
     Your printer, <em>pixel for pixel.</em>
   </PageHead>
   <section class="section section-plain" aria-label="Printers">

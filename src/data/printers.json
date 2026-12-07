@@ -2,7 +2,7 @@
  "generated": "2026-12-07",
  "release": "0.5.0-beta.3",
  "count": 170,
- "exporting": 105,
+ "exporting": 170,
  "printers": [
   {
    "id": "anet-n4",
@@ -26,10 +26,10 @@
    "formats": [
     {
      "label": "n4",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -77,10 +77,10 @@
    "formats": [
     {
      "label": "n7",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -128,10 +128,10 @@
    "formats": [
     {
      "label": "photon v2",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -9652,10 +9652,10 @@
    "formats": [
     {
      "label": "nanodlp",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -9703,10 +9703,10 @@
    "formats": [
     {
      "label": "nanodlp",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -9856,10 +9856,10 @@
    "formats": [
     {
      "label": "cxdlpv4",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -9907,10 +9907,10 @@
    "formats": [
     {
      "label": "cxdlpv4",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -9958,10 +9958,10 @@
    "formats": [
     {
      "label": "cxdlpv4",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -10599,10 +10599,10 @@
    "formats": [
     {
      "label": "cxdlpv4",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -10650,10 +10650,10 @@
    "formats": [
     {
      "label": "cxdlpv4",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -10854,10 +10854,10 @@
    "formats": [
     {
      "label": "cxdlpv4",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -11015,10 +11015,10 @@
    "formats": [
     {
      "label": "cxdlpv4",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -11154,10 +11154,10 @@
    "formats": [
     {
      "label": "cxdlpv4",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -13408,10 +13408,10 @@
    "formats": [
     {
      "label": ".goo v5.1",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -64380,10 +64380,10 @@
    "formats": [
     {
      "label": "qdt",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -65247,10 +65247,10 @@
    "formats": [
     {
      "label": "svgx",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -65298,10 +65298,10 @@
    "formats": [
     {
      "label": "svgx",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -65349,10 +65349,10 @@
    "formats": [
     {
      "label": "svgx",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -65400,10 +65400,10 @@
    "formats": [
     {
      "label": "svgx",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -65451,10 +65451,10 @@
    "formats": [
     {
      "label": "svgx",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -65502,10 +65502,10 @@
    "formats": [
     {
      "label": "svgx",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -65553,10 +65553,10 @@
    "formats": [
     {
      "label": "svgx",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -65604,10 +65604,10 @@
    "formats": [
     {
      "label": "svgx",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -65655,10 +65655,10 @@
    "formats": [
     {
      "label": "zip",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -65706,10 +65706,10 @@
    "formats": [
     {
      "label": "lgs4k",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -65801,10 +65801,10 @@
    "formats": [
     {
      "label": "lgs",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -65852,10 +65852,10 @@
    "formats": [
     {
      "label": "lgs30",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -65903,10 +65903,10 @@
    "formats": [
     {
      "label": "lgs120",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -65954,10 +65954,10 @@
    "formats": [
     {
      "label": "cws",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -66005,10 +66005,10 @@
    "formats": [
     {
      "label": "rgb.cws",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -66056,10 +66056,10 @@
    "formats": [
     {
      "label": "rgb.cws",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -66107,10 +66107,10 @@
    "formats": [
     {
      "label": "cws",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -66158,10 +66158,10 @@
    "formats": [
     {
      "label": "cws",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -66209,10 +66209,10 @@
    "formats": [
     {
      "label": "cws",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -66260,10 +66260,10 @@
    "formats": [
     {
      "label": "rgb.cws",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -66311,10 +66311,10 @@
    "formats": [
     {
      "label": "cws",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -66362,10 +66362,10 @@
    "formats": [
     {
      "label": "rgb.cws",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -66413,10 +66413,10 @@
    "formats": [
     {
      "label": "rgb.cws",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -66566,10 +66566,10 @@
    "formats": [
     {
      "label": "osf",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -66770,10 +66770,10 @@
    "formats": [
     {
      "label": "osf",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -66821,10 +66821,10 @@
    "formats": [
     {
      "label": "zip",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -67070,10 +67070,10 @@
    "formats": [
     {
      "label": "zip",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -67370,10 +67370,10 @@
    "formats": [
     {
      "label": "zip",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -67619,10 +67619,10 @@
    "formats": [
     {
      "label": "zip",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -67868,10 +67868,10 @@
    "formats": [
     {
      "label": "zip",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -68117,10 +68117,10 @@
    "formats": [
     {
      "label": "zip",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -69172,10 +69172,10 @@
    "formats": [
     {
      "label": "prz",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -69938,10 +69938,10 @@
    "formats": [
     {
      "label": "prz",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -74692,10 +74692,10 @@
    "formats": [
     {
      "label": "prz",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -75447,10 +75447,10 @@
    "formats": [
     {
      "label": "prz",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -75498,10 +75498,10 @@
    "formats": [
     {
      "label": "phz",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -78551,10 +78551,10 @@
    "formats": [
     {
      "label": "zip",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -78756,10 +78756,10 @@
    "formats": [
     {
      "label": "zip",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -84579,10 +84579,10 @@
    "formats": [
     {
      "label": "jxs",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -84630,10 +84630,10 @@
    "formats": [
     {
      "label": "gktwo.ctb v4",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -85260,10 +85260,10 @@
    "formats": [
     {
      "label": "zip klipper",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -85311,10 +85311,10 @@
    "formats": [
     {
      "label": "fdg",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -85362,10 +85362,10 @@
    "formats": [
     {
      "label": "fdg",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -85413,10 +85413,10 @@
    "formats": [
     {
      "label": "fdg",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -85464,10 +85464,10 @@
    "formats": [
     {
      "label": "svgx",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -85515,10 +85515,10 @@
    "formats": [
     {
      "label": "zip",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -85566,10 +85566,10 @@
    "formats": [
     {
      "label": "zip",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -85617,10 +85617,10 @@
    "formats": [
     {
      "label": "xml.cws",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -85668,10 +85668,10 @@
    "formats": [
     {
      "label": "zip",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
@@ -85719,10 +85719,10 @@
    "formats": [
     {
      "label": "zcodex",
-     "writable": false
+     "writable": true
     }
    ],
-   "exports": false,
+   "exports": true,
    "features": {
     "grayscale": true,
     "two_stage": false,
