@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T01:54:31Z",
+ "generated": "2026-12-07T11:40:13Z",
  "columns": [
   "In progress",
   "Next",
@@ -9,12 +9,12 @@
   "Done"
  ],
  "counts": {
-  "In progress": 4,
+  "In progress": 3,
   "Next": 14,
   "Quick wins": 0,
   "Backlog": 91,
   "Later": 2,
-  "Done": 455
+  "Done": 456
  },
  "items": [
   {
@@ -4571,12 +4571,12 @@
   },
   {
    "title": "Z anti-aliasing only on surfaces facing up",
-   "state": "open",
-   "column": "In progress",
+   "state": "closed",
+   "column": "Done",
    "labels": [
     "enhancement"
    ],
-   "closed": null
+   "closed": "2026-12-07"
   },
   {
    "title": "Lasso to split the bodies inside a loop into their own object",
