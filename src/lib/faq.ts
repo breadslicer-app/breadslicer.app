@@ -31,7 +31,7 @@ export const FAQ: QA[] = [
   },
   {
     q: "Is it finished?",
-    a: `Not yet. The build you can download is Breadslicer Dev ${release.version}, the work in progress. It prints, and the team prints with it; check the first print on a printer that has not been tested on real prints yet.`,
+    a: `It is an open beta: ${release.version}. It prints, and the team prints with it; check the first print on a printer that has not been tested on real prints yet.`,
   },
 ];
 

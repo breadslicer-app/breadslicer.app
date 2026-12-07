@@ -60,7 +60,7 @@ const open = Object.entries(counts).filter(([c]) => c !== "Done").reduce((s, [, 
               and no spinner to wait on.
             </p>
             <div class="cta-row">
-              <a class="button button-primary" href="#download" data-magnetic>Download Breadslicer Dev</a>
+              <a class="button button-primary" href="#download" data-magnetic>Download the beta</a>
               <a class="button button-ghost" href="#workflow" data-magnetic>See the workflow <span class="arrow" aria-hidden="true">→</span></a>
             </div>
             <dl class="hero-facts">
@@ -187,7 +187,7 @@ const open = Object.entries(counts).filter(([c]) => c !== "Done").reduce((s, [, 
         <p class="verify-kicker mono"><span class="verify-dot" aria-hidden="true"></span>Every number above is checkable</p>
         <h3 id="verify-title" class="verify-title">Don’t take our word for it.<br><em>Time it yourself.</em></h3>
         <p class="verify-lede">Benchmarks on a slicer’s own website are easy to fake. So here is the exact model from this run, and the app writes its own timings. Run it on your machine and compare.</p>
-        <p class="cta-row"><a class="button button-ghost" href="#download" data-magnetic>Get Breadslicer Dev <span class="arrow" aria-hidden="true">→</span></a></p>
+        <p class="cta-row"><a class="button button-ghost" href="#download" data-magnetic>Get the beta <span class="arrow" aria-hidden="true">→</span></a></p>
 
         <ol class="verify-steps">
           <li>
@@ -405,12 +405,12 @@ const open = Object.entries(counts).filter(([c]) => c !== "Done").reduce((s, [, 
     <section class="section section-cta" id="download" data-section="download" aria-labelledby="download-title">
       <div class="section-bar">
         <span class="mono">05 / Download</span>
-        <span class="mono section-bar-right">Dev build · {release.platform} · free software</span>
+        <span class="mono section-bar-right">Open beta · {release.platform} · free software</span>
       </div>
       <div class="cta-grid">
         <div>
           <h2 id="download-title">First slices, <em>now.</em></h2>
-          <p class="section-lede">Breadslicer Dev {release.version} is the build you can download today, for {release.platform}: the work in progress, rough edges included. It works, we print with it, and it will still surprise you somewhere: tell us where.</p>
+          <p class="section-lede">Breadslicer {release.version} is out, an open beta for {release.platform}. It works, we print with it, and it will still surprise you somewhere: tell us where.</p>
           <div class="cta-row">
             <a class="button button-primary" href={release.installer} data-magnetic>Download for {release.platform} <span class="button-sub">{release.installer_size}</span></a>
             <a class="button button-ghost" href={release.page} rel="noopener" data-magnetic>What’s in it <span class="arrow" aria-hidden="true">→</span></a>
@@ -427,16 +427,28 @@ const open = Object.entries(counts).filter(([c]) => c !== "Done").reduce((s, [, 
             <a class="mono" href={release.all} rel="noopener">All builds and their source on GitHub ↗</a>
           </div>
           <div class="dl-row">
-            <p class="dl-what"><b>Windows</b><span class="dl-tag mono">Dev {release.version}</span></p>
+            <p class="dl-what"><b>Windows</b><span class="dl-tag mono is-beta">Beta {release.version}</span></p>
             <p class="dl-files">
               <a class="dl-file" href={release.installer}>Installer <span class="mono">{release.installer_size}</span></a>
+              <a class="dl-file" href={release.zip}>Portable zip <span class="mono">{release.zip_size}</span></a>
             </p>
-            <p class="dl-note">The only build published right now: Breadslicer Dev, the work in progress, rough edges included. It installs as an app of its own, puts <code>.bread</code> files and their thumbnails in Explorer, and updates itself. <a class="link" href={release.page} rel="noopener">Release notes</a></p>
+            <p class="dl-note">The installer puts <code>.bread</code> files and their thumbnails in Explorer. The zip runs from any folder: unzip it and open <code>breadslicer.exe</code>. <a class="link" href={release.page} rel="noopener">Release notes</a></p>
           </div>
+          {release.dev && (
+            <div class="dl-row">
+              <p class="dl-what"><b>Windows</b><span class="dl-tag mono">Dev {release.dev.version}</span></p>
+              <p class="dl-files">
+                <a class="dl-file" href={release.dev.installer}>Installer <span class="mono">{release.dev.installer_size}</span></a>
+              </p>
+              <p class="dl-note">The work in progress, rough edges included. It installs beside Breadslicer as an app of its own and updates itself. <a class="link" href={release.dev.page} rel="noopener">Release notes</a></p>
+            </div>
+          )}
           <details class="dl-sums">
             <summary class="mono">SHA-256 checksums</summary>
             <dl>
               <div><dt>{release.version} installer</dt><dd><code>{release.installer_sha256}</code></dd></div>
+              <div><dt>{release.version} zip</dt><dd><code>{release.zip_sha256}</code></dd></div>
+              {release.dev && <div><dt>{release.dev.version} installer</dt><dd><code>{release.dev.installer_sha256}</code></dd></div>}
             </dl>
           </details>
         </section>
