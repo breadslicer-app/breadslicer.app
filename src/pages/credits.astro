@@ -17,7 +17,7 @@ const repo = "https://github.com/breadslicer-app/breadslicer";
         <p>The source code is public on GitHub: <a href={repo} rel="noopener">github.com/breadslicer-app/breadslicer</a>. Every build we distribute names the commit it was made from (<span class="menu-path">Help › Export Diagnostics…</span> shows it), and the repository carries the full license text, the <code>NOTICE</code> files and every third-party notice.</p>
         <p>Some libraries written for Breadslicer are licensed more permissively (Apache-2.0 or MIT) so they can be reused in other projects; each crate states its own license in its <code>Cargo.toml</code>.</p>
         <h2>Lineage</h2>
-        <p>Breadslicer started as a fork of <strong>SoulCrafted Slicer</strong>. Its support system, island scan, surface analysis and hollowing engine derive from <strong>DragonFruit</strong>: reworked since, they remain derived from it, and each file names its DragonFruit source at the top. Its Wi-Fi send to SDCP printers follows DragonFruit's SDCP plugin. Its repair, orientation, arrangement, manual-support editing and project format grew from there. We are grateful to the projects below: without them Breadslicer would not exist.</p>
+        <p>Breadslicer started as a fork of <strong>SoulCrafted Slicer</strong>. Its support system, surface analysis and hollowing engine derive from <strong>DragonFruit</strong>: reworked since, they remain derived from it, and each file names its DragonFruit source at the top. Its island scan, which once came from DragonFruit too, was rewritten for Breadslicer in 0.5.0-beta.4. Its Wi-Fi send to SDCP printers follows DragonFruit's SDCP plugin. Its repair, orientation, arrangement, manual-support editing and project format grew from there. We are grateful to the projects below: without them Breadslicer would not exist.</p>
       </div>
       <div class="prose">
         <h2 style="margin-top:0;padding-top:0;border-top:0">Get the source</h2>
@@ -47,8 +47,8 @@ const repo = "https://github.com/breadslicer-app/breadslicer";
             </tr>
             <tr>
               <td><strong>DragonFruit</strong><br><span class="muted small">Open Resin Alliance and contributors</span><br><a href="https://github.com/Open-Resin-Alliance/DragonFruit" rel="noopener">github.com/Open-Resin-Alliance/DragonFruit</a></td>
-              <td>The support system, ported to Rust and reworked since, still derived from it; the island scan and the surface analysis, from its island scan and overhang analysis; the voxel hollowing engine, from its MIT mesh crates; and the network send to SDCP printers, which follows its SDCP plugin, df-plugin-sdcp-v3. The first Anycubic and ELEGOO printer profiles and their product images came from its printer plugins.</td>
-              <td>Support system, island scan and surface analysis AGPL-3.0-or-later; mesh crates and SDCP plugin MIT</td>
+              <td>The support system, ported to Rust and reworked since, still derived from it; the surface analysis, from its overhang analysis; the voxel hollowing engine, from its MIT mesh crates; and the network send to SDCP printers, which follows its SDCP plugin, df-plugin-sdcp-v3. The first Anycubic and ELEGOO printer profiles and their product images came from its printer plugins.</td>
+              <td>Support system and surface analysis AGPL-3.0-or-later; mesh crates and SDCP plugin MIT</td>
             </tr>
             <tr>
               <td><strong>UVtools</strong><br><span class="muted small">PTRTECH, Tiago Conceição (sn4k3) and contributors</span><br><a href="https://github.com/sn4k3/UVtools" rel="noopener">github.com/sn4k3/UVtools</a></td>
