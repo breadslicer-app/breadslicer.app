@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T10:49:05Z",
+ "generated": "2026-12-07T01:54:31Z",
  "columns": [
   "In progress",
   "Next",
@@ -9,12 +9,12 @@
   "Done"
  ],
  "counts": {
-  "In progress": 5,
-  "Next": 0,
+  "In progress": 4,
+  "Next": 14,
   "Quick wins": 0,
-  "Backlog": 25,
+  "Backlog": 91,
   "Later": 2,
-  "Done": 452
+  "Done": 455
  },
  "items": [
   {
@@ -503,7 +503,7 @@
   {
    "title": "Automatic XY and elephant-foot compensation from calibration",
    "state": "open",
-   "column": "Backlog",
+   "column": "Next",
    "labels": [
     "area: profiles",
     "roadmap"
@@ -4357,14 +4357,14 @@
   },
   {
    "title": "Moving a support is hard to find: M highlights, dragging removes",
-   "state": "open",
-   "column": "In progress",
+   "state": "closed",
+   "column": "Done",
    "labels": [
     "bug",
     "area: supports",
     "area: ux"
    ],
-   "closed": null
+   "closed": "2026-12-07"
   },
   {
    "title": "Update from the window, as Caliper does",
@@ -4600,6 +4600,845 @@
    "column": "In progress",
    "labels": [],
    "closed": null
+  },
+  {
+   "title": "Calibrator: a depth feature that separates Z error from XY",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: profiles"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Overcure compensation on faces that look down at the vat",
+   "state": "open",
+   "column": "Next",
+   "labels": [
+    "enhancement",
+    "area: slicing"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Cure the support contacts a little less",
+   "state": "open",
+   "column": "Next",
+   "labels": [
+    "enhancement",
+    "area: slicing",
+    "area: supports"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Grey response curve per resin, so anti-aliased edges land where they should",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: profiles",
+    "area: slicing"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Detect printers that make grey by shortening the exposure",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: profiles",
+    "area: slicing"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Z anti-aliasing: drop the greys that will not cure",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: slicing"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Warn when the room is colder than at calibration",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: printing"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Shrinkage per resin applied to X and Y only",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: profiles"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Light-bleed compensation in Z",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: slicing"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Screen map: weak and strong zones of the printer's screen",
+   "state": "open",
+   "column": "Next",
+   "labels": [
+    "enhancement",
+    "area: printing",
+    "area: profiles"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Several exposures per layer",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: printing",
+    "area: slicing"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Let the estimated loads decide the supports while generating",
+   "state": "open",
+   "column": "Next",
+   "labels": [
+    "enhancement",
+    "area: supports"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Judge imported and pre-supported supports with the person's resin",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: analysis",
+    "area: supports"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Per-layer settings as formulas",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: printing"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Supports checked as springs: brace where a part sways",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: analysis",
+    "area: supports"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Supports on islands by size: centre, spread, or along the island",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: supports"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Keep tips a set distance from sharp edges",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: supports"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Contact size by place: larger on low points, smaller on edges",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: supports"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Space tips along edges against warping",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: supports"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Supports inside hollow cavities (with an on/off switch)",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: hollow",
+    "area: supports"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Pillars under large islands",
+   "state": "open",
+   "column": "Next",
+   "labels": [
+    "enhancement",
+    "area: supports"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Reduced supports per resin",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: profiles",
+    "area: supports"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Regenerating keeps the contact points that are still valid",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: supports"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Review the exported file itself, not the mesh",
+   "state": "open",
+   "column": "Next",
+   "labels": [
+    "enhancement",
+    "area: analysis"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Review: group each island with what rests on it, and go to its lowest part",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: analysis",
+    "area: ux"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Review: warn about pixels near the edge of the screen",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: analysis"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Suction-cup detection layer by layer",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: analysis"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Thin-wall detection",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: analysis"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Weak necks and levers in the Review",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: analysis"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Reference codes when slicing fails",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: ux"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Why did my print fail? A guided diagnosis",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: analysis",
+    "area: ux"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Mechanical analysis per layer",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: analysis"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Auto-orient: a term for staircase and visible surfaces",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: editor"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Auto-orient: a detail map that paints the protect-detail brush by itself",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: editor"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Auto-orient: prove an orientation by printing its finalists",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: editor"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Hollow: a map of where drains would work best",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: hollow"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Hollow: sparse voxels for very large models",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: hollow",
+    "area: performance"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Hollow: fill only the suction cups and resin traps",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: hollow"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Hollow: a brush to edit the hollow region",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: hollow"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Hollow outward (mould) and through the floor",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: hollow"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Assembly keys beyond pins and magnets",
+   "state": "open",
+   "column": "Next",
+   "labels": [
+    "enhancement",
+    "area: editor"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Text and labels, raised or engraved, on parts and bases",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: editor"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Simple booleans between models",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: editor"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Surface textures and ironing",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: editor"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Suggest cuts where connectors fit",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: editor"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Job and plate number printed on the raft",
+   "state": "open",
+   "column": "Next",
+   "labels": [
+    "enhancement",
+    "area: printing"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Part number and SKU on the plate sheet",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: printing"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Reprint only the parts that failed",
+   "state": "open",
+   "column": "Next",
+   "labels": [
+    "enhancement",
+    "area: printing"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Cost per part and per SKU on mixed plates",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: printing"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Exact resin volume counted from the layers",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: printing"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Print record: settings fingerprint, resin batch and operator",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: printing"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Print history and resin used, with notifications",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: printing"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Serial numbers added at the last moment",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: printing"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Sales orders into print jobs",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: printing",
+    "idea"
+   ],
+   "closed": null
+  },
+  {
+   "title": "An MCP server for assistants",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: tooling"
+   ],
+   "closed": null
+  },
+  {
+   "title": "SDCP: queue and file management on the printer",
+   "state": "open",
+   "column": "Next",
+   "labels": [
+    "enhancement",
+    "area: printing"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Publish the SDCP client as its own crate",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: architecture"
+   ],
+   "closed": null
+  },
+  {
+   "title": "SDCP: harden against what real printers do differently from the spec",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: printing"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Profiles for the new hardware: tilting and heated vats, dynamic release",
+   "state": "open",
+   "column": "Next",
+   "labels": [
+    "enhancement",
+    "area: profiles"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Assign a resin per region, for two-resin printers",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: printing"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Send to PrusaLink printers",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: printing"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Send to NanoDLP and Odyssey printers",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: printing"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Send to Anycubic and Creality network printers",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: printing"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Home Assistant integration",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: printing",
+    "idea"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Compare the camera with the expected layer",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: printing",
+    "idea"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Show huge meshes by levels of detail",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: performance"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Load meshes memory-mapped",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: performance"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Sort triangles by position (Morton order)",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: performance"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Per-thread memory arenas in the heavy jobs",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: performance"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Anti-aliased rasterising on the GPU",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: performance",
+    "area: slicing"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Public, reproducible benchmark against other slicers",
+   "state": "open",
+   "column": "Next",
+   "labels": [
+    "enhancement",
+    "area: community",
+    "area: performance"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Linux: test on Wayland and NVIDIA",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: platform"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Web version (WebAssembly and WebGPU)",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: platform",
+    "idea"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Microsoft Store, signed",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: delivery"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Explain everything: tooltips on every button and setting, and a tour",
+   "state": "open",
+   "column": "Next",
+   "labels": [
+    "accessibility",
+    "enhancement",
+    "area: ux"
+   ],
+   "closed": null
+  },
+  {
+   "title": "First launch guided",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: ux"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Explain hollow, solid and pre-supported files",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: docs",
+    "area: ux"
+   ],
+   "closed": null
+  },
+  {
+   "title": "More languages: German, French, Portuguese and Chinese",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: ux"
+   ],
+   "closed": null
+  },
+  {
+   "title": "A place to send us tested settings and printers",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: community"
+   ],
+   "closed": null
+  },
+  {
+   "title": "Shared resin profiles, checked automatically",
+   "state": "open",
+   "column": "Backlog",
+   "labels": [
+    "enhancement",
+    "area: community",
+    "area: profiles"
+   ],
+   "closed": null
+  },
+  {
+   "title": "README: say what Breadslicer is in its first sentence",
+   "state": "closed",
+   "column": "Done",
+   "labels": [
+    "area: docs"
+   ],
+   "closed": "2026-12-06"
+  },
+  {
+   "title": "Discord invite link expired",
+   "state": "closed",
+   "column": "Done",
+   "labels": [
+    "area: docs"
+   ],
+   "closed": "2026-12-06"
   }
  ]
 }
