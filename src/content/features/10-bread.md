@@ -3,7 +3,7 @@ title: Projects that open instantly.
 kicker: The .bread format
 order: 10
 facts:
-  - { k: Size, v: "8.5 MB where the STL is 94.9 MB" }
+  - { k: Size, v: "7.5 MB where the STL is 94.9 MB" }
   - { k: Lossless, v: "The exact same triangles back" }
   - { k: Editable, v: "Supports reopen as supports, not as a mesh" }
 ---

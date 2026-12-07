@@ -2,12 +2,13 @@
 import Base from "../layouts/Base.astro";
 import PageHead from "../components/PageHead.astro";
 
-// One 1.9 M-triangle miniature, saved four ways (our measurement).
+// One 1.9 M-triangle miniature, saved four ways (our measurement). The .bread is a project saved by
+// Breadslicer 0.5.0-beta.2 on 2026-12-06: 7,544,358 bytes, MESH v2, thumbnail and scene included.
 const sizes = [
   { name: "STL", mb: 94.9 },
   { name: "OBJ", mb: 73.1 },
   { name: "STL in a .zip", mb: 41.2 },
-  { name: ".bread", mb: 8.5, bread: true },
+  { name: ".bread", mb: 7.5, bread: true },
 ];
 const max = Math.max(...sizes.map((s) => s.mb));
 ---
@@ -48,7 +49,7 @@ const max = Math.max(...sizes.map((s) => s.mb));
               </div>
             ))}
           </div>
-          <p class="small muted" style="margin:18px 0 0">Our measurement, same model and same triangles in every file. The .bread file opens to the exact same mesh.</p>
+          <p class="small muted" style="margin:18px 0 0">Our measurement, same model and same triangles in every file. The .bread file is a project saved by Breadslicer 0.5.0-beta.2 (December 2026), thumbnail and scene included, and it opens to the exact same mesh.</p>
         </div>
       </div>
     </div>
