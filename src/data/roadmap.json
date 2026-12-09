@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T11:40:13Z",
+ "generated": "2026-12-09T12:52:27Z",
  "columns": [
   "In progress",
   "Next",
@@ -14,7 +14,7 @@
   "Quick wins": 0,
   "Backlog": 91,
   "Later": 2,
-  "Done": 456
+  "Done": 458
  },
  "items": [
   {
@@ -5439,6 +5439,20 @@
     "area: docs"
    ],
    "closed": "2026-12-06"
+  },
+  {
+   "title": "Supports from real prints: print check at Generate, mini supports, rafts",
+   "state": "closed",
+   "column": "Done",
+   "labels": [],
+   "closed": "2026-12-09"
+  },
+  {
+   "title": "Microsoft Store package",
+   "state": "closed",
+   "column": "Done",
+   "labels": [],
+   "closed": "2026-12-09"
   }
  ]
 }
