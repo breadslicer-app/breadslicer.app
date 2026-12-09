@@ -45,6 +45,7 @@ export const GET: APIRoute = async () => {
     `- [Roadmap](${base}/roadmap/): the real work board`,
     `- [Changelog](${base}/changelog/)`,
     `- [Credits and licenses](${base}/credits/)`,
+    `- [Privacy policy](${base}/privacy/): no account, no analytics, no telemetry; models stay on the PC`,
     "",
     "## Blog",
     "",

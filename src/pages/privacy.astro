@@ -1,0 +1,43 @@
+---
+// Privacy policy, also the URL the Microsoft Store listing gives (Partner Center asks for one).
+// What the app does was checked in its code by the Breadslicer thread on 2026-12-09; change it only with them.
+import Base from "../layouts/Base.astro";
+import PageHead from "../components/PageHead.astro";
+
+const UPDATED = "9 December 2026";
+---
+<Base title="Privacy policy" description="Breadslicer has no account, no analytics and no telemetry, and your models, projects and settings stay on your PC. The few connections it makes, what diagnostics contain, and what this website collects.">
+  <PageHead eyebrow="Privacy" lede="Breadslicer works on your PC. It has no account and no sign-in, no analytics and no telemetry, and it never sends your models, projects or settings anywhere.">
+    Your models stay <em>on your PC.</em>
+  </PageHead>
+
+  <section class="section section-plain" aria-label="Privacy policy">
+    <div class="wrap prose" style="margin-bottom:clamp(56px,8vw,96px)">
+      <p class="muted small">Last updated {UPDATED}.</p>
+
+      <h2>The Breadslicer app</h2>
+      <p>Opening, supporting, hollowing, slicing and exporting all happen on your computer. Breadslicer connects to the network only in these cases:</p>
+      <ul>
+        <li><strong>Checking for updates.</strong> The installer and zip versions ask GitHub for its list of Breadslicer releases (api.github.com) a few seconds after Breadslicer opens. That request goes to GitHub, under <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub’s privacy statement</a>. An installer is downloaded only when you ask for it. Turn the check off in <span class="menu-path">Preferences › Privacy</span>. The Microsoft Store version doesn’t check anything: the Store updates it.</li>
+        <li><strong>Network printers.</strong> Sending a print to an ELEGOO printer (SDCP) and watching its camera happen inside your local network only, and only when you look for a printer or choose one.</li>
+        <li><strong>Links.</strong> The Patreon, Ko-fi, Discord and GitHub buttons only open your web browser.</li>
+      </ul>
+
+      <h2>Diagnostics</h2>
+      <p><span class="menu-path">Help › Export Diagnostics…</span> saves a zip on your PC. It is never sent on its own: you decide whether to share it, and with whom. File paths and your user name are replaced before it is saved, and your models go in only if you tick the box for them.</p>
+      <p>The diagnostic log is off by default. If you turn it on, it is kept on your PC, and it turns itself off when you close Breadslicer.</p>
+
+      <h2>What Breadslicer keeps</h2>
+      <p>Your settings, autosaves, project versions and logs are kept in your user data folder, on your PC.</p>
+
+      <h2>This website</h2>
+      <p>breadslicer.app uses no cookies and no analytics. It is hosted on GitHub Pages, and GitHub may keep technical logs such as IP addresses. Its fonts come from Google Fonts, so your browser asks Google for them. Downloads come from GitHub.</p>
+
+      <h2>Your rights</h2>
+      <p>The app sends us nothing, so we hold no data about you from it. If you write to us on Discord or GitHub, those services keep what you write under their own policies. We don’t sell data and we don’t share it with anyone.</p>
+
+      <h2>Contact</h2>
+      <p>SynrgStudio. Questions about privacy: write to us on <a href="/community/">Discord</a> or open an issue on <a href="https://github.com/breadslicer-app/breadslicer/issues" rel="noopener">GitHub</a>.</p>
+    </div>
+  </section>
+</Base>
