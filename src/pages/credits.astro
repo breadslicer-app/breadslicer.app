@@ -17,7 +17,7 @@ const repo = "https://github.com/breadslicer-app/breadslicer";
         <p>The source code is public on GitHub: <a href={repo} rel="noopener">github.com/breadslicer-app/breadslicer</a>. Every build we distribute names the commit it was made from (<span class="menu-path">Help › Export Diagnostics…</span> shows it), and the repository carries the full license text, the <code>NOTICE</code> files and every third-party notice.</p>
         <p>Some libraries written for Breadslicer are licensed more permissively (Apache-2.0 or MIT) so they can be reused in other projects; each crate states its own license in its <code>Cargo.toml</code>.</p>
         <h2>Lineage</h2>
-        <p>Breadslicer started as a fork of <strong>SoulCrafted Slicer</strong>. Its support system, surface analysis and hollowing engine derive from <strong>DragonFruit</strong>: reworked since, they remain derived from it, and each file names its DragonFruit source at the top. Its island scan, which once came from DragonFruit too, was rewritten for Breadslicer in 0.5.0-beta.4. Its Wi-Fi send to SDCP printers follows DragonFruit's SDCP plugin. Its repair, orientation, arrangement, manual-support editing and project format grew from there. We are grateful to the projects below: without them Breadslicer would not exist.</p>
+        <p>Breadslicer started as a fork of <strong>SoulCrafted Slicer</strong>. Everything since was written for Breadslicer: its supports, hollowing, island scan, repair, orientation, arrangement, manual-support editing, project format, network printer link and printer and resin sources. We are grateful to the projects below: without them Breadslicer would not exist.</p>
       </div>
       <div class="prose">
         <h2 style="margin-top:0;padding-top:0;border-top:0">Get the source</h2>
@@ -46,24 +46,9 @@ const repo = "https://github.com/breadslicer-app/breadslicer";
               <td>AGPL-3.0, with libraries under Apache-2.0</td>
             </tr>
             <tr>
-              <td><strong>DragonFruit</strong><br><span class="muted small">Open Resin Alliance and contributors</span><br><a href="https://github.com/Open-Resin-Alliance/DragonFruit" rel="noopener">github.com/Open-Resin-Alliance/DragonFruit</a></td>
-              <td>The support system, ported to Rust and reworked since, still derived from it; the surface analysis, from its overhang analysis; the voxel hollowing engine, from its MIT mesh crates; and the network send to SDCP printers, which follows its SDCP plugin, df-plugin-sdcp-v3. The first Anycubic and ELEGOO printer profiles and their product images came from its printer plugins.</td>
-              <td>Support system and surface analysis AGPL-3.0-or-later; mesh crates and SDCP plugin MIT</td>
-            </tr>
-            <tr>
               <td><strong>UVtools</strong><br><span class="muted small">PTRTECH, Tiago Conceição (sn4k3) and contributors</span><br><a href="https://github.com/sn4k3/UVtools" rel="noopener">github.com/sn4k3/UVtools</a></td>
               <td>The Creality CXDLP, ChiTuBox CTB (versions 2 to 4), Anycubic ZIP and Anycubic binary printer-file writers, ported to Rust from v7.1.1. The bundled printer profiles are converted from the PrusaSlicer profiles UVtools ships. UVtools also reads our files back to validate them.</td>
               <td>AGPL-3.0-or-later</td>
-            </tr>
-            <tr>
-              <td><strong>three.js</strong> and <strong>three-mesh-bvh</strong><br><span class="muted small">three.js authors; Garrett Johnson</span></td>
-              <td>The subset of their math and bounding-volume code the ported support system relies on, transliterated to Rust so results match.</td>
-              <td>MIT</td>
-            </tr>
-            <tr>
-              <td><strong>fdlibm</strong><br><span class="muted small">Sun Microsystems</span></td>
-              <td>sin and cos as JavaScript engines compute them, so the ported support system places supports identically.</td>
-              <td>Sun permission notice</td>
             </tr>
             <tr>
               <td><strong>meshoptimizer</strong><br><span class="muted small">Arseny Kapoulkine</span></td>
@@ -77,7 +62,7 @@ const repo = "https://github.com/breadslicer-app/breadslicer";
             </tr>
             <tr>
               <td><strong>manifold-rust</strong> (Lars Brubaker), a Rust port of <strong>Manifold</strong> (Emmett Lalish and contributors)</td>
-              <td>Its polygon triangulator closes cuts, and its booleans are the plane cut's fallback and cut along strokes and lassos.</td>
+              <td>Its polygon triangulator closes the plane cut, and its plane split is the cut's fallback.</td>
               <td>Apache-2.0</td>
             </tr>
             <tr>
@@ -89,6 +74,21 @@ const repo = "https://github.com/breadslicer-app/breadslicer";
               <td><strong>retina</strong> (Scott Lamb)</td>
               <td>Reads the camera stream over RTSP; Breadslicer carries a copy with a more tolerant header reader.</td>
               <td>MIT or Apache-2.0</td>
+            </tr>
+            <tr>
+              <td><strong>faer</strong><br><span class="muted small">sarah quiñones and contributors</span></td>
+              <td>Its sparse Cholesky factorisation solves the supports' beam frame.</td>
+              <td>MIT</td>
+            </tr>
+            <tr>
+              <td><strong>krilla</strong> (Laurenz Stampfl), with <strong>pdf-writer</strong> and <strong>subsetter</strong> (Typst)</td>
+              <td>Writes the plate checklist PDF and embeds the part of Noto Sans it uses.</td>
+              <td>MIT or Apache-2.0</td>
+            </tr>
+            <tr>
+              <td><strong>ureq</strong>, with <strong>rustls</strong>, <strong>ring</strong> and <strong>webpki-roots</strong></td>
+              <td>The check for a new version.</td>
+              <td>MIT or Apache-2.0; ring Apache-2.0 and ISC; webpki-roots CDLA-Permissive-2.0</td>
             </tr>
             <tr>
               <td><strong>Slint</strong>, <strong>wgpu</strong> and the Rust ecosystem</td>
