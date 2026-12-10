@@ -49,7 +49,7 @@ export function software(description: string) {
     softwareVersion: release.version,
     datePublished: release.date,
     downloadUrl: release.installer,
-    installUrl: release.installer,
+    installUrl: release.store.page,
     fileSize: release.installer_size,
     releaseNotes: release.page,
     license: "https://www.gnu.org/licenses/agpl-3.0.html",
