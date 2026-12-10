@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T04:14:39Z",
+ "generated": "2026-12-10T19:51:37Z",
  "columns": [
   "In progress",
   "Next",
@@ -9,7 +9,7 @@
   "Done"
  ],
  "counts": {
-  "In progress": 3,
+  "In progress": 4,
   "Next": 14,
   "Quick wins": 0,
   "Backlog": 91,
@@ -5462,6 +5462,15 @@
     "bug"
    ],
    "closed": "2026-12-09"
+  },
+  {
+   "title": "Turned panels with anti-aliasing print other edge greys than the layer view shows",
+   "state": "open",
+   "column": "In progress",
+   "labels": [
+    "bug"
+   ],
+   "closed": null
   }
  ]
 }
