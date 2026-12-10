@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T12:52:27Z",
+ "generated": "2026-12-10T04:14:39Z",
  "columns": [
   "In progress",
   "Next",
@@ -14,7 +14,7 @@
   "Quick wins": 0,
   "Backlog": 91,
   "Later": 2,
-  "Done": 458
+  "Done": 459
  },
  "items": [
   {
@@ -5452,6 +5452,15 @@
    "state": "closed",
    "column": "Done",
    "labels": [],
+   "closed": "2026-12-09"
+  },
+  {
+   "title": "Fix all places no tip on the small islands the new engine leaves",
+   "state": "closed",
+   "column": "Done",
+   "labels": [
+    "bug"
+   ],
    "closed": "2026-12-09"
   }
  ]
