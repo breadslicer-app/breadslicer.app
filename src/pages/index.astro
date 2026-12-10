@@ -432,7 +432,7 @@ const open = Object.entries(counts).filter(([c]) => c !== "Done").reduce((s, [, 
               <a class="dl-file" href={release.store.installer}>Get it from the Store</a>
               <a class="dl-file" href={release.store.page} rel="noopener">Store page</a>
             </p>
-            <p class="dl-note">The Store installs Breadslicer and updates it for you. Windows 10 (1809) or later, 64-bit.</p>
+            <p class="dl-note">The Store has {release.store.version}, installs it and updates it for you. Windows 10 (1809) or later, 64-bit.</p>
           </div>
           <div class="dl-row">
             <p class="dl-what"><b>Windows</b><span class="dl-tag mono is-beta">Beta {release.version}</span></p>
