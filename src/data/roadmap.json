@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T19:51:37Z",
+ "generated": "2026-12-11T10:20:05Z",
  "columns": [
   "In progress",
   "Next",
@@ -9,12 +9,12 @@
   "Done"
  ],
  "counts": {
-  "In progress": 4,
+  "In progress": 3,
   "Next": 14,
   "Quick wins": 0,
   "Backlog": 91,
   "Later": 2,
-  "Done": 459
+  "Done": 461
  },
  "items": [
   {
@@ -5465,12 +5465,21 @@
   },
   {
    "title": "Turned panels with anti-aliasing print other edge greys than the layer view shows",
-   "state": "open",
-   "column": "In progress",
+   "state": "closed",
+   "column": "Done",
    "labels": [
     "bug"
    ],
-   "closed": null
+   "closed": "2026-12-11"
+  },
+  {
+   "title": "Load paint on supports is not cut at the layer on show",
+   "state": "closed",
+   "column": "Done",
+   "labels": [
+    "bug"
+   ],
+   "closed": "2026-12-11"
   }
  ]
 }
