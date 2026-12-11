@@ -25,11 +25,11 @@
  },
  "dev": {
   "_note": "Breadslicer Dev, the pre-release channel: its own app beside the release. Update with every dev build the thread announces.",
-  "version": "0.5.0-dev.7",
-  "date": "2026-12-07",
-  "installer": "https://github.com/breadslicer-app/breadslicer/releases/download/v0.5.0-dev.7/Breadslicer-0.5.0-dev.7-windows-x64-setup.exe",
-  "installer_size": "44.9 MB",
-  "installer_sha256": "569ba433a674b391de9f4d07c2512b9db3af68baf5eae4c016a98cff5d8eac06",
-  "page": "https://github.com/breadslicer-app/breadslicer/releases/tag/v0.5.0-dev.7"
+  "version": "0.5.0-dev.8",
+  "date": "2026-12-11",
+  "installer": "https://github.com/breadslicer-app/breadslicer/releases/download/v0.5.0-dev.8/Breadslicer-0.5.0-dev.8-windows-x64-setup.exe",
+  "installer_size": "37.0 MB",
+  "installer_sha256": "9933b9060ad54ae86317e33fc59b124a10b8d2e55fcb0cb2f96316929a3a395a",
+  "page": "https://github.com/breadslicer-app/breadslicer/releases/tag/v0.5.0-dev.8"
  }
 }
