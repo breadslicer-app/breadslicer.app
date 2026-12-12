@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T10:20:05Z",
+ "generated": "2026-12-12T04:16:46Z",
  "columns": [
   "In progress",
   "Next",
@@ -9,7 +9,7 @@
   "Done"
  ],
  "counts": {
-  "In progress": 3,
+  "In progress": 4,
   "Next": 14,
   "Quick wins": 0,
   "Backlog": 91,
@@ -5480,6 +5480,13 @@
     "bug"
    ],
    "closed": "2026-12-11"
+  },
+  {
+   "title": "Supports as one bent tube instead of rods and balls",
+   "state": "open",
+   "column": "In progress",
+   "labels": [],
+   "closed": null
   }
  ]
 }
