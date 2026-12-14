@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T08:40:17Z",
+ "generated": "2026-12-14T01:01:43Z",
  "columns": [
   "In progress",
   "Next",
@@ -9,10 +9,10 @@
   "Done"
  ],
  "counts": {
-  "In progress": 4,
+  "In progress": 6,
   "Next": 14,
   "Quick wins": 0,
-  "Backlog": 91,
+  "Backlog": 90,
   "Later": 2,
   "Done": 463
  },
@@ -3983,7 +3983,7 @@
   {
    "title": "Mix the resin before printing, inside the print file",
    "state": "open",
-   "column": "Backlog",
+   "column": "In progress",
    "labels": [
     "area: printing",
     "idea"
@@ -5497,6 +5497,13 @@
   },
   {
    "title": "Reinforce finishes in one press, and presses again by itself until nothing is weak",
+   "state": "open",
+   "column": "In progress",
+   "labels": [],
+   "closed": null
+  },
+  {
+   "title": "Add projects to the open scene from the command line (--add)",
    "state": "open",
    "column": "In progress",
    "labels": [],
